@@ -1,0 +1,8 @@
+1. Bag of words representation: [skl-groups](https://github.com/dougalsutherland/skl-groups)
+2. Bridges: [Bridges](https://www.psc.edu/bridges/user-guide/running-jobs)
+3. Neuro Hack Week: [NHW](https://neurohackweek.github.io/nhw2017/)
+4. Nipy: [Nipy](http://nipy.org/workshops/2017-03-boston/index.html)
+5. Dicom Reader: [dcm2niix](https://github.com/rordenlab/dcm2niix)
+6. Chest Imaging Platform: [CIP](https://github.com/acil-bwh/ChestImagingPlatform)
+7. Basis (Matlab code compilation and compatibility): [BASIS](https://github.com/cmake-basis/BASIS)
+8. [Cerebellar Atlas Data](https://osf.io/f45gu/)
