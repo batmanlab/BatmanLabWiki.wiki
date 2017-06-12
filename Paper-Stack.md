@@ -1,8 +1,12 @@
-# Deep Learning
+# Machine Learning
 ## GAN, VAE, and Variational Inference
 * Generative Adversarial Networks, [Click Here](https://arxiv.org/abs/1406.2661)
 * Stacked Generative Adversarial Networks, 2017, [Click Here](https://arxiv.org/abs/1612.04357)
 * Auto Encoding Variational Bayes, 2013, [Click Here](https://arxiv.org/abs/1312.6114)
+* Stochastic Variational Inference, 2012, [Click Here](https://arxiv.org/abs/1206.7051)
+
+## General Deep Learning
+* Deep Set, 2017, [Click Here](https://arxiv.org/abs/1703.06114)
 
 # Causality 
 
