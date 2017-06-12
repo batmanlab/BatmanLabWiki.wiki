@@ -1,3 +1,8 @@
+# Deep Learning
+* 
+
+# Causality 
+
 # Statistical Techniques in GWAS 
 
 * Wen, X., Pique-Regi, R., & Luca, F. (2017). Integrating molecular QTL data into genome-wide genetic association analysis: Probabilistic assessment of enrichment and colocalization. PLoS genetics, 13(3), e1006646. [Click Here](http://ecas.wvu.edu/javad/ContentServer.pdf)`
@@ -5,3 +10,4 @@
 * Multivariate Linear Models for GWAS reterived from: [Click Here](http://statweb.stanford.edu/~sabatti/Preprints/MultiGWAS.pdf)
 * Testing hypotheses on a tree: new error rates and controlling strategies reterived from: [Click Here](https://arxiv.org/pdf/1705.07529.pdf)
 
+# Clinical papers about COPD
