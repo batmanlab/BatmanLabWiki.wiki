@@ -8,6 +8,10 @@
 ## General Deep Learning
 * Deep Set, 2017, [Click Here](https://arxiv.org/abs/1703.06114)
 
+## Comparing Distributions and Kernel Methods
+* On the Estimation of α-Divergences [Click Here](https://www.cs.cmu.edu/~schneide/poczos11a.pdf)
+* Testing and Learning on Distributions with Symmetric Noise Invariance [Click Here](https://arxiv.org/abs/1703.07596)
+
 # Causality 
 
 # Statistical Techniques in GWAS 
@@ -18,3 +22,7 @@
 
 
 # Clinical papers on COPD
+
+# Lung Segmentation
+* Pulmonary lobe segmentation based on ridge surface sampling and shape model fitting [Click Here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3843757/)
+* Sampling and Visualizing Creases with Scale-Space Particles [Click Here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2891996/)
