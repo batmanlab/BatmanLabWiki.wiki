@@ -13,7 +13,7 @@ Cd CIPBuild
 ```
 3. Configure and generate CIP
 ```
-ccmake  
+ccmake  /pylon1/project_name/user_name/CIPBuild ./CIP
 ```
 * Check install path in cmake file. Change it to desired install directory
 * Recommended install directory: /home/user_name/CIP_Install
