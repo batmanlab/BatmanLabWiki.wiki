@@ -1,5 +1,6 @@
 1. Git clone the development branch of CIP
 ```
+cd /home/user_name/
 git clone https://github.com/acil-bwh/ChestImagingPlatform.git CIP
 cd CIP
 git checkout develop
@@ -13,7 +14,7 @@ Cd CIPBuild
 ```
 3. Configure and generate CIP
 ```
-ccmake ./CIP
+ccmake /home/user_name/CIP
 ```
 * Check install path in cmake file. Change it to desired install directory
 * Recommended install directory: /home/user_name/CIP_Install
