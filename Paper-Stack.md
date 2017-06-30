@@ -26,3 +26,6 @@
 # Lung Segmentation
 * Pulmonary lobe segmentation based on ridge surface sampling and shape model fitting [Click Here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3843757/)
 * Sampling and Visualizing Creases with Scale-Space Particles [Click Here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2891996/)
+
+# Misc and Other resources
+* A stack of papers on deep learning and medical imaging [Click Here](https://github.com/albarqouni/Deep-Learning-for-Medical-Applications)
