@@ -4,6 +4,7 @@
 * Stacked Generative Adversarial Networks, 2017, [Click Here](https://arxiv.org/abs/1612.04357)
 * Auto Encoding Variational Bayes, 2013, [Click Here](https://arxiv.org/abs/1312.6114)
 * Stochastic Variational Inference, 2012, [Click Here](https://arxiv.org/abs/1206.7051)
+* 
 
 ## General Deep Learning
 * Deep Set, 2017, [Click Here](https://arxiv.org/abs/1703.06114)
@@ -12,7 +13,14 @@
 * On the Estimation of α-Divergences [Click Here](https://www.cs.cmu.edu/~schneide/poczos11a.pdf)
 * Testing and Learning on Distributions with Symmetric Noise Invariance [Click Here](https://arxiv.org/abs/1703.07596)
 
+# Domain Transfer
+* Learning Transferable Features with Deep Adaptation Networks, [Click Here] (https://arxiv.org/pdf/1502.02791.pdf)
+* Domain-Adversarial Training of Neural Networks, 2014, [Click Here] (https://arxiv.org/pdf/1505.07818.pdf)
+
+
 # Causality 
+
+
 
 # Statistical Techniques in GWAS 
 * Integrating molecular QTL data into genome-wide genetic association analysis: Probabilistic assessment of enrichment and colocalization. PLoS genetics,  [Click Here](http://ecas.wvu.edu/javad/ContentServer.pdf)
