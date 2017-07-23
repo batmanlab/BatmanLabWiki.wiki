@@ -39,3 +39,6 @@
 
 # Misc and Other Resources
 * A stack of papers on deep learning and medical imaging [Click Here](https://github.com/albarqouni/Deep-Learning-for-Medical-Applications)
+# word2vec
+Distributed Representations of Words and Phrases
+and their Compositionality[Click Here](http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf)
