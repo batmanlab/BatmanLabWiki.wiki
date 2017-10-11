@@ -15,3 +15,6 @@
 # Python and Friends
 * Combine Using C and Python: https://github.com/tmcclintock/cffi_example
 * Gallery of Plots in Python: http://pythonplot.com/
+
+# Misc
+* Make presentation with IPython Notebook: https://github.com/datitran/jupyter2slides
