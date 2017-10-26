@@ -12,9 +12,10 @@
 * Course Slides about RL: https://mila.umontreal.ca/en/cours/deep-learning-summer-school-2017/slides/
 * Papers about GAN: https://github.com/nightrome/really-awesome-gan
 
-# Python and Friends
+# Python and Notebook
 * Combine Using C and Python: https://github.com/tmcclintock/cffi_example
 * Gallery of Plots in Python: http://pythonplot.com/
+* Make presentation with IPython Notebook: https://github.com/datitran/jupyter2slides
+* Collaborative IPython Notebook: g.co/colab
 
 # Misc
-* Make presentation with IPython Notebook: https://github.com/datitran/jupyter2slides
