@@ -1,6 +1,8 @@
 
 # CompBio Tools
 * Python Library for handling genetic data: https://hail.is/docs/stable/index.html
+* SNPRelate: Parallel computing toolset for relatedness and principal component analysis of SNP data: https://github.com/zhengxwen/SNPRelate
+* Tools for Genome Wide Association Studies: http://bioconductor.org/packages/release/bioc/html/GWASTools.html
 
 # Geep Learning Repos
 * Good repo on various VAE/GAN: https://github.com/wiseodd/generative-models
