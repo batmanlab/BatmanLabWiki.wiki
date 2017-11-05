@@ -5,7 +5,7 @@
 * Mask R-CNN
 
 # Papers suggested by Sumedha
-* 
+* On Unifying Deep Generative Models
 
 # Papers suggested by Javad
 
