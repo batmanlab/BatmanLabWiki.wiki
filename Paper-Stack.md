@@ -1,7 +1,7 @@
 # Group Meeting paper Stack
 * 
 
-# Papers suggested by Mibgming
+# Papers suggested by Mingming
 * Mask R-CNN
 
 # Papers suggested by Sumedha
