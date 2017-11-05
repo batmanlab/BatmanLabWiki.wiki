@@ -12,6 +12,10 @@
 # Paper Suggested by Kayhan
 * Spatial Transformer Networks
 * Discrete Renyi Classifiers 
+* Deep and Hierarchical Implicit Models
+* Implicit Causal Models for Genome-wide Association Studies
+
+
 
 ## Comparing Distributions and Kernel Methods
 * On the Estimation of α-Divergences [Click Here](https://www.cs.cmu.edu/~schneide/poczos11a.pdf)
