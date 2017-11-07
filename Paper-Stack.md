@@ -38,14 +38,6 @@
 
 # Clinical papers on COPD
 
-# Lung Segmentation
-* Pulmonary lobe segmentation based on ridge surface sampling and shape model fitting [Click Here]
- (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3843757/)
-* Sampling and Visualizing Creases with Scale-Space Particles [Click Here]
- (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2891996/)
 
 # Misc and Other Resources
 * A stack of papers on deep learning and medical imaging [Click Here](https://github.com/albarqouni/Deep-Learning-for-Medical-Applications)
-# word2vec
-Distributed Representations of Words and Phrases
-and their Compositionality[Click Here](http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf)
