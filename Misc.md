@@ -1,6 +1,7 @@
 
 # CompBio Tools
 * Python Library for handling genetic data: https://hail.is/docs/stable/index.html
+* R package for handling genetic data: https://github.com/XiaoleiLiuBio/MVP
 * SNPRelate: Parallel computing toolset for relatedness and principal component analysis of SNP data: https://github.com/zhengxwen/SNPRelate
 * Tools for Genome Wide Association Studies: http://bioconductor.org/packages/release/bioc/html/GWASTools.html
 
