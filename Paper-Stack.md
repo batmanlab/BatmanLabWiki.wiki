@@ -15,6 +15,7 @@
 * Deep and Hierarchical Implicit Models
 * Implicit Causal Models for Genome-wide Association Studies
 * NeuralFDR: Learning Discovery Thresholds from Hypothesis Features
+* Attend, Infer, Repeat: Fast Scene Understanding with Generative Models
 
 ## Comparing Distributions and Kernel Methods
 * On the Estimation of α-Divergences [Click Here](https://www.cs.cmu.edu/~schneide/poczos11a.pdf)
