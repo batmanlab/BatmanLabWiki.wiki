@@ -3,11 +3,11 @@
 * Python Library for handling genetic data: https://hail.is/docs/stable/index.html
 * R package for handling genetic data: https://github.com/XiaoleiLiuBio/MVP
 * SNPRelate: Parallel computing toolset for relatedness and principal component analysis of SNP data: https://github.com/zhengxwen/SNPRelate
-* Tools for Genome Wide Association Studies: http://bioconductor.org/packages/release/bioc/html/GWASTools.html
+* Tools for Genome-Wide Association Studies: http://bioconductor.org/packages/release/bioc/html/GWASTools.html
 * R package to access TCGA data: https://github.com/BioinformaticsFMRP/TCGAbiolinksGUI
 * R package to visualize genomic data: https://github.com/griffithlab/GenVisR
 
-# Geep Learning Repos
+# Deep Learning Repos
 * Good repo on various VAE/GAN: https://github.com/wiseodd/generative-models
 * UNet in PyTorch: https://github.com/shiba24/3d-unet
 * Library for Generative Models using PyTorch: https://github.com/uber/pyro
