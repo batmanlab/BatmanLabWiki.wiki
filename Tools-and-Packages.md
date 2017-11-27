@@ -6,6 +6,11 @@
 * Tools for Genome-Wide Association Studies: http://bioconductor.org/packages/release/bioc/html/GWASTools.html
 * R package to access TCGA data: https://github.com/BioinformaticsFMRP/TCGAbiolinksGUI
 * R package to visualize genomic data: https://github.com/griffithlab/GenVisR
+* Read PLINK in R -- method (1): https://www.bioconductor.org/packages/release/bioc/html/snpStats.html
+* Read PLINK in R -- method (2): https://github.com/QuantGen/BEDMatrix
+* Read PLINK in R -- method (3) -- Not good for big data: https://cran.r-project.org/web/packages/MultiPhen/index.html
+* Read PLINK in R -- method (4): https://github.com/gabraham/plink2R
+* Read PLINK in R -- method (5): https://cran.r-project.org/web/packages/BGData/BGData.pdf
 
 # Deep Learning Repos
 * Good repo on various VAE/GAN: https://github.com/wiseodd/generative-models
