@@ -29,3 +29,4 @@
 * Collaborative IPython Notebook: g.co/colab
 
 # Misc
+* Connect to R running in a remote server: https://github.com/cloudyr/rmote
