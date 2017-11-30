@@ -22,7 +22,10 @@
 * Course Slides about RL: https://mila.umontreal.ca/en/cours/deep-learning-summer-school-2017/slides/
 * Papers about GAN: https://github.com/nightrome/really-awesome-gan
 
-# Python and Notebook
+# Python and Jupyter
+* Interactive Programming with C++ in Jupyter: https://blog.jupyter.org/interactive-workflows-for-c-with-jupyter-fe9b54227d92
+* Interactive 2D visualization in Jupyter: https://github.com/bloomberg/bqplot
+* Interactive 3D visualization in Jupyter: https://github.com/maartenbreddels/ipyvolume
 * Combine Using C and Python: https://github.com/tmcclintock/cffi_example
 * Gallery of Plots in Python: http://pythonplot.com/
 * Make presentation with IPython Notebook: https://github.com/datitran/jupyter2slides
