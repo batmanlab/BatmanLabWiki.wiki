@@ -1,3 +1,5 @@
+## Run jupyter notebook on an interactive node
+
 ### login the an interactive GPU node
 interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1
 
