@@ -24,6 +24,7 @@
 
 # Python and Jupyter
 * Interactive Programming with C++ in Jupyter: https://blog.jupyter.org/interactive-workflows-for-c-with-jupyter-fe9b54227d92
+* An amazingly simple tool to develop command line interface: http://docopt.org/
 * Interactive 2D visualization in Jupyter: https://github.com/bloomberg/bqplot
 * Interactive 3D visualization in Jupyter: https://github.com/maartenbreddels/ipyvolume
 * Combine Using C and Python: https://github.com/tmcclintock/cffi_example
