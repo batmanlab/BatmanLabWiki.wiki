@@ -17,6 +17,7 @@
 * NeuralFDR: Learning Discovery Thresholds from Hypothesis Features
 * Attend, Infer, Repeat: Fast Scene Understanding with Generative Models
 * Decoupled Neural Interfaces using Synthetic Gradients
+* A Linear-Time Kernel Goodness-of-Fit Test
 
 
 ## Comparing Distributions and Kernel Methods
