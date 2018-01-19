@@ -28,6 +28,8 @@
 * Learning Transferable Features with Deep Adaptation Networks, [Click Here](https://arxiv.org/pdf/1502.02791.pdf)
 * Domain-Adversarial Training of Neural Networks, 2014, [Click Here](https://arxiv.org/pdf/1505.07818.pdf)
 
+# Gaze Project
+* Faster gaze prediction with dense networks and Fisher pruning
 
 # Causality 
 
