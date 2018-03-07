@@ -11,6 +11,7 @@
 * Read PLINK in R -- method (3) -- Not good for big data: https://cran.r-project.org/web/packages/MultiPhen/index.html
 * Read PLINK in R -- method (4): https://github.com/gabraham/plink2R
 * Read PLINK in R -- method (5): https://cran.r-project.org/web/packages/BGData/BGData.pdf
+* Fast Gene Set Enrichment Analysis : https://github.com/ctlab/fgsea
 
 # Deep Learning Repos
 * Good repo on various VAE/GAN: https://github.com/wiseodd/generative-models
