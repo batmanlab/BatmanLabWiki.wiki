@@ -15,3 +15,6 @@ http://www.research.ibm.com/university/awards/phdfellowship.shtml
 
 # ACM
 http://www.sighpc.org/fellowships
+
+# NIH
+https://grants.nih.gov/grants/guide/rfa-files/RFA-RM-18-010.html
