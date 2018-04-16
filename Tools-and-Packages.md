@@ -33,5 +33,8 @@
 * Make presentation with IPython Notebook: https://github.com/datitran/jupyter2slides
 * Collaborative IPython Notebook: g.co/colab
 
+# Natural Language Processing Tools
+* https://spacy.io/
+
 # Misc
 * Connect to R running in a remote server: https://github.com/cloudyr/rmote
