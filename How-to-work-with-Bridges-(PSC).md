@@ -33,3 +33,5 @@ export JUPYTER_RUNTIME_DIR=~/.jupyter
 ```
 jupyter notebook
 ```
+
+# submit a job
