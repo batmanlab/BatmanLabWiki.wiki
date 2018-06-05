@@ -34,4 +34,19 @@ export JUPYTER_RUNTIME_DIR=~/.jupyter
 jupyter notebook
 ```
 
-# submit a job
+# Submit a job
+jobName=ctcogan_train
+for jobId in 0
+do
+    logDir=/pghbio/dbmi/batmanlab/mgong1/exp_dir/${jobName}
+    if [ ! -d "${logDir}" ]; then
+        mkdir ${logDir}
+    fi
+    outFile=${logDir}/output_${jobName}${jobId}.log
+    errorFile=${logDir}/error_${jobName}${jobId}.log
+    echo submit ${jobName}${jobId}
+    echo ${outFile}
+    echo ${errorFile}
+    sbatch -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -n 10 -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
+    sbatch -A ac5616p -p GPU-shared --gres=gpu:p100:1  -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
+done
