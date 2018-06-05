@@ -39,7 +39,7 @@ jupyter notebook
 jobName=ctcogan_train
 for jobId in 0
 do
-    logDir=/pghbio/dbmi/batmanlab/mgong1/exp_dir/${jobName}
+    logDir=/pghbio/dbmi/batmanlab/mgong1/expDir/${jobName}
     if [ ! -d "${logDir}" ]; then
         mkdir ${logDir}
     fi
