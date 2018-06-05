@@ -35,6 +35,7 @@ jupyter notebook
 ```
 
 # Submit a job
+```
 jobName=ctcogan_train
 for jobId in 0
 do
@@ -50,3 +51,4 @@ do
     sbatch -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -n 10 -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
     sbatch -A ac5616p -p GPU-shared --gres=gpu:p100:1  -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
 done
+```
