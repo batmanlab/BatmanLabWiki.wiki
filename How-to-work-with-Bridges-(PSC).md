@@ -39,7 +39,7 @@ jupyter notebook
 #!/bin/sh
 jobName=ctcogan_train
 logDir=/pghbio/dbmi/batmanlab/mgong1/expDir/${jobName}
-for jobId in 0
+for jobId in 1
 do
     if [ ! -d "${logDir}" ]; then
         mkdir ${logDir}
@@ -49,7 +49,7 @@ do
     echo submit ${jobName}${jobId}
     echo ${outFile}
     echo ${errorFile}
-    sbatch -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -n 10 -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
-    sbatch -A ac5616p -p GPU-shared --gres=gpu:p100:1  -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
+    #sbatch -A bi561ip -p DBMI-GPU --gres=gpu:p100:2 -n 10 -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
+    sbatch -A ac5616p -p GPU --gres=gpu:p100:2  -o ${outFile} -e ${errorFile} -t 48:00:00  ${jobName}.sh
 done
 ```
