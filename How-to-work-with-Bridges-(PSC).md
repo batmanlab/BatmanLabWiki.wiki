@@ -36,6 +36,7 @@ jupyter notebook
 
 # Submit a job
 ```
+#!/bin/sh
 jobName=ctcogan_train
 logDir=/pghbio/dbmi/batmanlab/mgong1/expDir/${jobName}
 for jobId in 0
