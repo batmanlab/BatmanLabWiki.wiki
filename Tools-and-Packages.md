@@ -36,5 +36,10 @@
 # Natural Language Processing Tools
 * https://spacy.io/
 
+# Causal Discovery:
+* R package for causal effect: https://arxiv.org/pdf/1806.07161.pdf
+* Python package for causal data challenge: https://github.com/kevinmcgregor/CausalChallenge2016
+
+
 # Misc
 * Connect to R running in a remote server: https://github.com/cloudyr/rmote
