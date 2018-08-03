@@ -41,5 +41,8 @@
 * Python package for causal data challenge: https://github.com/kevinmcgregor/CausalChallenge2016
 
 
+# Public Data for Segmentation
+* Medical Segmentation Decathlon: http://medicaldecathlon.com/#tasks
+
 # Misc
 * Connect to R running in a remote server: https://github.com/cloudyr/rmote
