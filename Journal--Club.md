@@ -4,6 +4,6 @@ Session| Date| Topic| Presenter|
 1| 08/17/2018|[Context: An Algorithm for Determining Negation, Experience, and Temporal Status from Clinical Reports](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2757457/pdf/nihms117020.pdf) |Sumedha Singla|
 1| 08/17/2018|[NegEX:A simple algorithm for identifying negated findings and diseases in discharge summaries.](https://ac.els-cdn.com/S1532046401910299/1-s2.0-S1532046401910299-main.pdf?_tid=34693c62-d3e3-4f60-aa8b-69eb25204529&acdnat=1534286363_0e1c0c3a071d2b372834ba5f0b179320)|Sumedha Singla|
 2|08/24/2018|Empowering Statistical Independence Tests Using Unpaired Data|ming ming|
-
+3|08/30/2018|Grad-CAM:Visual Explanations from Deep Networks via Gradient-based Localization(https://arxiv.org/pdf/1610.02391)|Payman|
  
 
