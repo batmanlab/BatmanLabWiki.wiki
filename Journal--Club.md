@@ -7,5 +7,5 @@ Session| Date| Topic| Presenter|
 3|08/30/2018|[Grad-CAM:Visual Explanations from Deep Networks via Gradient-based Localization](https://arxiv.org/pdf/1610.02391)|Payman|
 4|10/25/2018|Neptune EMR Data Demo|Ke Yu|
 5|11/01/2018|[A Survey on Transfer Learning](https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf)|Ke Yu|
- 
+6|11/15/2018|Empowering Statistical Independence Tests Using Unpaired Data|ming ming|
 
