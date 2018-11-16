@@ -17,10 +17,5 @@
         <div id="deadlinesdiv"></div>
         <br />
       </div>
-      <div id="signature">
-        Created by <a href="https://twitter.com/karpathy">@karpathy</a>, modified by Xun Zheng and me <a href="https://twitter.com/ben_lengerich">(@blengerich)</a>.<br>
-        This list is not intended to be comprehensive,<br>
-        but please contact me if you have a suggestion.
-      </div>
     </article>
   </div>
