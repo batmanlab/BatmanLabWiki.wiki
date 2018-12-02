@@ -35,7 +35,7 @@
 
 # Natural Language Processing Tools
 * https://spacy.io/
-* Amazon pipeline for medical text (https://aws.amazon.com/comprehend/medical/?sc_icampaign=launch_comp-med_reinvent18&sc_ichannel=ha&sc_icontent=awssm-1653&sc_iplace=ribbon&trk=ha_awssm-1653)
+* Amazon pipeline for medical text ([Amazon Link](https://aws.amazon.com/comprehend/medical/?sc_icampaign=launch_comp-med_reinvent18&sc_ichannel=ha&sc_icontent=awssm-1653&sc_iplace=ribbon&trk=ha_awssm-1653))
 
 # Causal Discovery:
 * R package for causal effect: https://arxiv.org/pdf/1806.07161.pdf
