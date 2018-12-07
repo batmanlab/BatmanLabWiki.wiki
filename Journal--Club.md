@@ -8,4 +8,5 @@ Session| Date| Topic| Presenter|
 4|10/25/2018|Neptune EMR Data Demo|Ke Yu|
 5|11/01/2018|[A Survey on Transfer Learning](https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf)|Ke Yu|
 6|11/15/2018|Empowering Statistical Independence Tests Using Unpaired Data|Mingming Gong|
-
+7|11/28/2018|Subject2Vec: Generative-Discriminative Approach from a Set of Image Patches to a Vector|Sumedha|
+8|11/30/2018|COPD severity prediction and its interpretation with topic modeling|Payman|
