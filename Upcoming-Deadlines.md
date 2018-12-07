@@ -1,1 +1,1 @@
- [Deadlines](https://gatechke.github.io)
+ [Deadlines](https://gatechke.github.io/deadline.html)
