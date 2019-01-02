@@ -1,14 +1,23 @@
 The advantage of using DBMI cluster is that we won't be charged but it is much smaller. Please use DBMI for development purposes.
 
-# How to get an interactive GPU session with DBMI cluster?
-The general command is the same:
+# DBMI Cluster
+
+## CPU Node
+This is how you can get an interactive session on a CPU node:
+```
+interact -A bi561ip -p DBMI  -t 08:00:00
+```
+
+## GPU Node 
+This is how you can get an interactive GPU session with DBMI cluster:
 
 ```
 interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1
 ```
 Note that the grant number has changed and argument for the `-p` has changed too. Here, we are asking for one `p100` GPU.
 
-# How to get an interactive GPU session with Bridge cluster?
+# Bridge cluster
+## GPU Node 
 Here is how you can get allocation with GPUs (general XSEDE grant):
 
 ```
