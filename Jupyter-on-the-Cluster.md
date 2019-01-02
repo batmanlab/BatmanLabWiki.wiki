@@ -1,10 +1,11 @@
-## Run jupyter notebook on an interactive node
-
-### login the an interactive GPU node
-interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1
+## Get an interactive session
+Follow the instruction here to get an interactive session:
+[Interactive Session on the Cluster](https://github.com/kayhan-batmanghelich/BatmanLab/wiki/How-to-work-with-Bridges-(PSC))
 
 ### set runtime directory, do not forget, otherwise you will get a runtime error!!!
+```
 export JUPYTER_RUNTIME_DIR=~/.jupyter
+```
 
 ### start jupyter notebook
 jupyter notebook
