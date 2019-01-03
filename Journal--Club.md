@@ -10,5 +10,5 @@ Session| Date| Topic| Presenter|
 6|11/15/2018|Empowering Statistical Independence Tests Using Unpaired Data|Mingming Gong|
 7|11/28/2018|Subject2Vec: Generative-Discriminative Approach from a Set of Image Patches to a Vector|Sumedha Singla|
 8|11/30/2018|COPD severity prediction and its interpretation with topic modeling|Payman Yadollahpour|
-9|01/08/2019|TBD|Kayhan Batmanghelich|
+9|01/08/2019|[GAN DISSECTION: VISUALIZING AND UNDERSTANDING GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1811.10597.pdf)|Kayhan Batmanghelich|
 10|01/15/2019|TBD|Junxiang Chen|
