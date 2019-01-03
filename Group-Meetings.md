@@ -1,6 +1,6 @@
 **2019 Spring Semester**
-
-Session| Date| Presenter|
+https://github.com/kayhan-batmanghelich/BatmanLab/wiki/_new
+Session| Date| Leader|
 |:-------------| :------------- |:---------|
 1| 01/07/2019|Sumedha Singla|
 2| 01/14/2019|Yanwu Xu|
