@@ -9,33 +9,54 @@ This is how you can get an interactive session on a CPU node:
 ```
 interact -A bi561ip -p DBMI  -t 08:00:00 --ntasks-per-node=28 -N 1
 ```
-* -A: project id
-* -p: partition name
-* -t: time (8 hours max limit)
-* -N: number of nodes
-* --ntasks-per-node: Number of cores to allocate per node [set this value high if you are running into memory issues]
+* `-A`: project id
+* `-p`: partition name
+* `-t`: time (8 hours max limit)
+* `-N`: number of nodes
+* `--ntasks-per-node`: Number of cores to allocate per node [set this value high if you are running into memory issues]
 
 One DBMI CPU node have 128 GB memory/node, 28 cores/node, 8TB on-node storage.
+
 In DBMI partition we have 8 such nodes.
 ## p100 GPU Node 
 This is how you can get an interactive GPU session with DBMI cluster:
 
 ```
-interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1
+interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1 -t 08:00:00 
 ```
-Note that the argument for the `-p` has changed. Here, we are asking for one `p100` GPU.
+Note that the argument for the `-p` has changed.
+* `--gres=gpu:p100:1` [the gpu: type of gpu: number of gpus]:  Here, it requests  p100 GPU node with 1 gpu.
+
+One p100 GPU node have 2 gpus each with 16 GB GPU-memory and 32 cores.
+
+In DBMI-GPU partition we have 2 such nodes (dgpu001 and dgpu002)
+
 
 ## titan-xp GPU node 
+This is how you can get an interactive GPU session with DBMI cluster:
+
+```
+interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:2 -N 1 -t 08:00:00 
+```
+* `--gres=gpu:titan-xp:2`:  requests the use of  titan-xp GPU node with 2 gpu's.
+
+One titan-xp GPU node have 8 gpus each with 12 GB GPU-memory.
+
+In DBMI-GPU partition we have 2 such nodes (dgpu003 and dgpu004)
 
 # Bridge cluster
+
+Project id: ac5616p (general XSEDE grant)
+
 ## GPU Node 
-Here is how you can get allocation with GPUs (general XSEDE grant):
+Here is how you can get allocation with GPUs:
 
 ```
-interact -A ac5616p -p GPU  --gres=gpu:p100:2
+interact -A ac5616p -p GPU --gres=gpu:p100:2 -N 1 -t 08:00:00 
 ```
 
-The number after `-A` is our grant number. It may change from year to year. The `-p` specifies the partition; for example, if you want to get a session from shared GPU's you can change it to `-p GPU-shared`. The symbols after `--gres` specify gpu and type of graphics card (here we specified two by `p100:2`). 
+* The number after `-A` is our grant number. It may change from year to year. 
+* The `-p` specifies the partition; for example, if you want to get a session from shared GPU's you can change it to `-p GPU-shared` and similarly for small-gpus `-p GPU-small`
 
 # Run jupyter notebook on an interactive node
 
