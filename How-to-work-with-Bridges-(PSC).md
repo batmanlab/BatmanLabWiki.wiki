@@ -15,14 +15,15 @@ interact -A bi561ip -p DBMI  -t 08:00:00 --ntasks-per-node=28 -N 1
 * -N: number of nodes
 * --ntasks-per-node: Number of cores to allocate per node [set this value high if you are running into memory issues]
 
-One DBMI CPU node have 128 GB memory/node, 28 cores/node, 8TB on-node storage and 168 max nodes.
+One DBMI CPU node have 128 GB memory/node, 28 cores/node, 8TB on-node storage.
+In DBMI partition we have 8 such nodes.
 ## p100 GPU Node 
 This is how you can get an interactive GPU session with DBMI cluster:
 
 ```
-interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1
+interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1
 ```
-Note that the grant number has changed and argument for the `-p` has changed too. Here, we are asking for one `p100` GPU.
+Note that the argument for the `-p` has changed. Here, we are asking for one `p100` GPU.
 
 ## titan-xp GPU node 
 
