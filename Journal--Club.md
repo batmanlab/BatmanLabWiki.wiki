@@ -11,7 +11,7 @@ Session| Date| Topic| Presenter|
 7|11/28/2018|Subject2Vec: Generative-Discriminative Approach from a Set of Image Patches to a Vector|Sumedha Singla|
 8|11/30/2018|COPD severity prediction and its interpretation with topic modeling|Payman Yadollahpour|
 9|01/08/2019|[GAN DISSECTION: VISUALIZING AND UNDERSTANDING GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1811.10597.pdf)|Kayhan Batmanghelich|
-10|01/15/2019|TBD|Junxiang Chen|
+10|01/15/2019|[Isolating Sources of Disentanglement in VAEs](https://arxiv.org/pdf/1802.04942.pdf)|Junxiang Chen|
 11|01/22/2019|TBD|Yanwu Xu|
 12|01/29/2019|TBD|Mingming Gong|
 13|02/05/2019|TBD|Payman Yadollahpour|
