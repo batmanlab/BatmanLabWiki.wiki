@@ -67,8 +67,8 @@ interact -A ac5616p -p GPU-AI --gres=gpu:volta32:2 -N 1 -t 08:00:00
 ```
 
 * There are 2 kinds of gpus in this partition
-1. volta32: [`--gres=volta32:2`] maximum 2 gpus per node
-2. volta16: [`--gres=gpu:volta16:4`] maximum 4 gpus per node
+1. volta32: [`--gres=volta32:2`] maximum 16 gpus per node, with 32 GB memory/gpu. There is 1 such node in partition GPU-AI
+2. volta16: [`--gres=gpu:volta16:4`] maximum 8 gpus per node, with 16 GB memory/gpu. There are 8 such nodes in partition GPU-AI.
 
 # Run jupyter notebook on an interactive node
 
