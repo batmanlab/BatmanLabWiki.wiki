@@ -1,20 +1,30 @@
-The advantage of using DBMI cluster is that we won't be charged but it is much smaller. Please use DBMI for development purposes.
+The advantage of using DBMI cluster is that we won't be charged but it is much smaller in terms of number of nodes available (not computing power). Please use DBMI for development purposes.
 
 # DBMI Cluster
+
+Project id: bi561ip
 
 ## CPU Node
 This is how you can get an interactive session on a CPU node:
 ```
-interact -A bi561ip -p DBMI  -t 08:00:00
+interact -A bi561ip -p DBMI  -t 08:00:00 --ntasks-per-node=28 -N 1
 ```
+* -A: project id
+* -p: partition name
+* -t: time (8 hours max limit)
+* -N: number of nodes
+* --ntasks-per-node: Number of cores to allocate per node [set this value high if you are running into memory issues]
 
-## GPU Node 
+One DBMI CPU node have 128 GB memory/node, 28 cores/node, 8TB on-node storage and 168 max nodes.
+## p100 GPU Node 
 This is how you can get an interactive GPU session with DBMI cluster:
 
 ```
 interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1
 ```
 Note that the grant number has changed and argument for the `-p` has changed too. Here, we are asking for one `p100` GPU.
+
+## titan-xp GPU node 
 
 # Bridge cluster
 ## GPU Node 
