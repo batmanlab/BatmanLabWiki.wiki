@@ -12,3 +12,6 @@ Session| Date| Topic| Presenter|
 8|11/30/2018|COPD severity prediction and its interpretation with topic modeling|Payman Yadollahpour|
 9|01/08/2019|[GAN DISSECTION: VISUALIZING AND UNDERSTANDING GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1811.10597.pdf)|Kayhan Batmanghelich|
 10|01/15/2019|TBD|Junxiang Chen|
+11|01/15/2019|TBD|Yanwu Xu|
+12|01/22/2019|TBD|Mingming Gong|
+13|01/29/2019|TBD|Payman Yadollahpour|
