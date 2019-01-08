@@ -57,6 +57,18 @@ interact -A ac5616p -p GPU --gres=gpu:p100:2 -N 1 -t 08:00:00
 
 * The number after `-A` is our grant number. It may change from year to year. 
 * The `-p` specifies the partition; for example, if you want to get a session from shared GPU's you can change it to `-p GPU-shared` and similarly for small-gpus `-p GPU-small`
+* There are 2 kinds of gpus in this partition
+1. p100: [`--gres=gpu:p100:2`] maximum 2 gpus per node
+2. k80: [`--gres=gpu:k80:4`] maximum 4 gpus per node
+
+## GPU-AI Node 
+```
+interact -A ac5616p -p GPU-AI --gres=gpu:volta32:2 -N 1 -t 08:00:00 
+```
+
+* There are 2 kinds of gpus in this partition
+1. volta32: [`--gres=volta32:2`] maximum 2 gpus per node
+2. volta16: [`--gres=gpu:volta16:4`] maximum 4 gpus per node
 
 # Run jupyter notebook on an interactive node
 
