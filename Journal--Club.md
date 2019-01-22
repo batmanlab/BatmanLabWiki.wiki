@@ -13,5 +13,5 @@ Session| Date| Topic| Presenter|
 9|01/08/2019|[GAN DISSECTION: VISUALIZING AND UNDERSTANDING GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1811.10597.pdf)|Kayhan Batmanghelich|
 10|01/15/2019|[Isolating Sources of Disentanglement in VAEs](https://arxiv.org/pdf/1802.04942.pdf)|Junxiang Chen|
 11|01/22/2019|[SPECTRAL NORMALIZATION FOR GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1802.05957.pdf)|Yanwu Xu|
-12|01/29/2019|TBD|Mingming Gong|
+12|01/29/2019|[Poincaré Embeddings for Learning Hierarchical Representations](https://arxiv.org/pdf/1705.08039.pdf)|Ke Yu|
 13|02/05/2019|TBD|Payman Yadollahpour|
