@@ -61,3 +61,5 @@ And run `sh <name_of_script>.sh`. The script will give you instructions on how t
 ### Work with GPU-AI
 
 Detailed information can be found [here](https://github.com/kayhan-batmanghelich/BatmanLab/wiki/How-to-work-with-Bridges-(PSC))
+
+If you use `exit` to log yourself out, you will notice you end the GPU session. Instead, use `logout` to log out without intervening the session.
