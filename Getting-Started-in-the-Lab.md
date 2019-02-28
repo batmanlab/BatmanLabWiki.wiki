@@ -54,7 +54,7 @@ Jupyter notebook comes with Anaconda3. You can run `jupyter notebook` to launch 
 
 To have a local visualization of your notebook, you need to run the script from [here](https://github.com/kayhan-batmanghelich/BatmanLab/wiki/Jupyter-on-the-Cluster) to your folder. 
 
-And run `sh <name_of_script>.sh`. The script will give you instructions on how to open jupyter notebook in your local browser. When the browser asks for the password, use the `token` the script returns you (the part after `token=`).
+And run `bash <name_of_script>.sh`. The script will give you instructions on how to open jupyter notebook in your local browser. When the browser asks for the password, use the `token` the script returns you (the part after `token=`).
 
 
 
