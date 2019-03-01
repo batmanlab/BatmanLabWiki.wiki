@@ -62,15 +62,12 @@ interact -A ac5616p -p GPU --gres=gpu:p100:2 -N 1 -t 08:00:00
 2. k80: [`--gres=gpu:k80:4`] maximum 4 gpus per node
 
 ## GPU-AI Node 
-Use volta16 if you want to use jupyter notebook(Reference:https://www.psc.edu/bridges-ai-early-users)
-For example:
+Use volta16 if you want to use jupyter notebook, for example:
 ```
 interact -A ac5616p -p GPU-AI --gres=gpu:volta16:1 -N 1 -t 08:00:00
 ```
-Otherwise, you can use volta32 if needed
-```
-interact -A ac5616p -p GPU-AI --gres=gpu:volta32:2 -N 1 -t 08:00:00 
-```
+Otherwise, you can use volta32 if needed.
+(Reference:https://www.psc.edu/bridges-ai-early-users)
 
 * There are 2 kinds of gpus in this partition
 1. volta32: [`--gres=volta32:2`] maximum 16 gpus per node, with 32 GB memory/gpu. There is 1 such node in partition GPU-AI
