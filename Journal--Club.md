@@ -16,4 +16,4 @@ Session| Date| Topic| Presenter|
 12|01/29/2019|[Poincaré Embeddings for Learning Hierarchical Representations](https://arxiv.org/pdf/1705.08039.pdf)|Ke Yu|
 13|02/05/2019|[Neural Ordinary Differential Equations](https://arxiv.org/abs/1806.07366)|Payman Yadollahpour|
 14|02/26/2019|[Hierarchical implicit models and likelihood-free variational inference](http://papers.nips.cc/paper/7136-hierarchical-implicit-models-and-likelihood-free-variational-inference)|Mingming Gong
-15|04/09/2019|Introduction to reinforcement learning|Yuansheng Zhu
+15|04/09/2019|Markov Decision Process|Yuansheng Zhu
