@@ -19,7 +19,7 @@ Session| Date| Topic| Presenter|
 15|04/09/2019|[RL: Markov Decision Process -- Chapter 3](http://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf)|Yuansheng Zhu
 16|04/16/2019|RL: Q Learning|Sumedha Singla
 17|04/23/2019|RL: Policy Gradient|Payman
-18|06/04/2019|RL: Q Learning and RL revision|Sumedha Singla
+18|06/04/2019|RL: Deep Q Learning and RL revision|Sumedha Singla
 19|06/11/2019|RL: Policy Gradient|Payman
 20|06/25/2019|-|Ke Yu
 21|07/02/2019|-|Brian
