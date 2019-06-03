@@ -9,8 +9,13 @@
 5| 02/11/2019|Ke Yu|
 6| 04/01/2019|Payman Yadollahpour|
 7| 04/08/2019|Junxiang Chen|
-8| 06/13/2019|Mingming Gong|
-9| 06/27/2019|Sumedha Singla|
-10| 07/11/2019|Ke Yu|
-11| 06/18/2019|Brain Pollack|
-12| 06/25/2019|Junxiang Chen|
+
+**2019 Summer Semester**
+
+|Session| Date| Leader|
+|:-------------| :------------- |:---------|
+1| 06/13/2019|Mingming Gong|
+2| 06/27/2019|Sumedha Singla|
+3| 07/11/2019|Ke Yu|
+4| 06/18/2019|Brain Pollack|
+5| 06/25/2019|Junxiang Chen|
