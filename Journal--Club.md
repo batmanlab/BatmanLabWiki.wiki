@@ -1,4 +1,6 @@
 # Agenda 
+**2019 Spring Semester**
+
 Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
 1| 08/17/2018|[Context: An Algorithm for Determining Negation, Experience, and Temporal Status from Clinical Reports](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2757457/pdf/nihms117020.pdf) |Sumedha Singla|
@@ -19,9 +21,15 @@ Session| Date| Topic| Presenter|
 15|04/09/2019|[RL: Markov Decision Process -- Chapter 3](http://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf)|Yuansheng Zhu
 16|04/16/2019|RL: Q Learning|Sumedha Singla
 17|04/23/2019|RL: Policy Gradient|Payman
-18|06/04/2019|RL: Deep Q Learning and RL revision|Sumedha Singla
-19|06/11/2019|RL: Policy Gradient|Payman
-20|06/25/2019|-|Ke Yu
-21|07/02/2019|ICML Debriefing|Junxiang Chen
-22|07/09/2019|-|Brain
-23|07/16/2019|[BERT-NLP language modeling](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html) |Sumedha
+
+
+**2019 Summer Semester**
+
+Session| Date| Topic| Presenter|
+|:-------------| :------------- |:-------------| :-----|
+1|06/04/2019|RL: Deep Q Learning and RL revision|Sumedha Singla
+2|06/11/2019|RL: Policy Gradient|Payman
+3|06/25/2019|-|Ke Yu
+4|07/02/2019|ICML Debriefing|Junxiang Chen
+5|07/09/2019|-|Brain
+6|07/16/2019|[BERT-NLP language modeling](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html) |Sumedha
