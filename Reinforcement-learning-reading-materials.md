@@ -1,0 +1,7 @@
+* [Notes.pdf](https://github.com/kayhan-batmanghelich/BatmanLab/blob/master/RL/Notes.pdf): Introducing the notation, definitions, MDP, value and policy iteration recap.
+* Model-Free RL algorithms: Monte Carlo, SARSA, Q-learning ([link](https://medium.com/deep-math-machine-learning-ai/ch-12-1-model-free-reinforcement-learning-algorithms-monte-carlo-sarsa-q-learning-65267cb8d1b4))
+* Q-Learning ([link](https://medium.freecodecamp.org/diving-deeper-into-reinforcement-learning-with-q-learning-c18d0db58efe))
+* Deep Q-learning: [D-QL](https://www.nature.com/articles/nature14236), [slides](https://www.cs.cmu.edu/~katef/DeepRLFall2018/lecture_DQL_katef2018.pdf), [slides](https://drive.google.com/file/d/0BxXI_RttTZAhVUhpbDhiSUFFNjg/view)
+* Some applications: [Object localization](http://slazebni.cs.illinois.edu/publications/iccv15_active.pdf), [image segmentation](http://openaccess.thecvf.com/content_cvpr_2018/papers/Song_SeedNet_Automatic_Seed_CVPR_2018_paper.pdf),  [image registration](https://www.aaai.org/ocs/index.php/AAAI/AAAI17/paper/view/14751/14296),  [anatomical landmark detection](https://link.springer.com/chapter/10.1007/978-3-319-46726-9_27), [GAN Q-learning](https://arxiv.org/pdf/1805.04874.pdf), [GAN and action critic methods](https://arxiv.org/pdf/1610.01945.pdf)
+* Future reading: [Double Deep QL](https://arxiv.org/pdf/1509.06461.pdf)
+* Summary [presentation](https://github.com/kayhan-batmanghelich/BatmanLab/blob/master/RL/RL.pptx)
