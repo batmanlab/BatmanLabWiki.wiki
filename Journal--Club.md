@@ -30,7 +30,7 @@ Session| Date| Topic| Presenter|
 1|06/04/2019|RL: Deep Q Learning and RL revision|Sumedha Singla
 2|06/11/2019|RL: Policy Gradient|Payman
 3|06/25/2019|RL: Policy Gradient Application|Payman
-4|07/02/2019|-|Ke Yu
-5|07/09/2019|ICML Debriefing|Junxiang Chen
+4|07/02/2019|ICML Debriefing|Junxiang Chen
+5|07/09/2019|-|Ke Yu
 6|07/16/2019|-|Brain
 7|07/23/2019|[BERT-NLP language modeling](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html) |Sumedha
