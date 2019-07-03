@@ -16,6 +16,12 @@ It will take some time, and after that, the project is moved to the Batmanlab or
 ## Update the url in your local git repository.
 * Open the local git repository folder in the terminal.
 * run ``` git remove -v```
-* Note the git remote origin url here is not updated to https://github.com/batmanlab/project-name 
+* Note the git remote origin URL here is not updated to https://github.com/batmanlab/project-name 
 * run ``` git remote set-url origin https://github.com/batmanlab/project-name.git ```
+* Verify the changes by doing a ```commit```. The commit should be reflected in the project and visible at https://github.com/batmanlab/project-name
+
+# Maintaining a copy of the project in your own git hub account.
+As a result of the above change, the project is no longer in your GitHub account. Follow the below instructions to have a local copy of the project under your GitHub account and make the batmanlab organization project as the remote.
+1. 
+
 
