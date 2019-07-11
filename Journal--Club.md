@@ -32,5 +32,6 @@ Session| Date| Topic| Presenter|
 3|06/25/2019|RL: Policy Gradient Application|Payman
 4|07/02/2019|ICML Debriefing|Junxiang Chen
 5|07/09/2019|RL: Inverse RL|Ke Yu
-6|07/16/2019|[Self Supervised Learning](https://arxiv.org/pdf/1905.09272.pdf)|Brain
-7|07/23/2019|[BERT-NLP language modeling](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html) |Sumedha
+6|07/16/2019|[BERT-NLP language modeling](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html) |Sumedha
+7|07/23/2019|[Self Supervised Learning](https://arxiv.org/pdf/1905.09272.pdf)|Brain
+
