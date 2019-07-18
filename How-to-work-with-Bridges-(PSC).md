@@ -89,3 +89,23 @@ export JUPYTER_RUNTIME_DIR=~/.jupyter
 ```
 jupyter notebook
 ```
+
+# Setting up sbatch file
+
+#SBATCH -p DBMI-GPU
+
+#SBATCH -N 1
+
+#SBATCH -A bi561ip 
+
+#SBATCH --ntasks-per-node 28
+
+#SBATCH -t 48:00:00 # HH:MM:SS
+
+#SBATCH --gres=gpu:p100:2
+
+#SBATCH --time-min=00:30:00
+
+#SBATCH --mail-type=ALL
+
+#SBATCH --mail-user=singla
