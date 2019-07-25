@@ -39,4 +39,4 @@ Session| Date| Topic| Presenter|
 10|08/13/2019|Survey paper on GAN | 
 11|08/20/2019|Application of ML method on COPD or lung images | Junxiang Chen
 12|08/27/2019|Application paper on Drug embedding or Drug discovery | Ke Yu
-
+13|09/03/2019|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
