@@ -34,7 +34,7 @@ Session| Date| Topic| Presenter|
 5|07/09/2019|RL: Inverse RL|Ke Yu
 6|07/16/2019|[BERT-NLP language modeling](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html) |Sumedha
 7|07/23/2019|[Self Supervised Learning](https://arxiv.org/pdf/1905.09272.pdf)|Brain
-8|07/30/2019|ICLR|Junxiang Chen
+8|07/30/2019|Deep Learning in Medical Image Registration: A Survey(https://arxiv.org/pdf/1903.02026.pdf)|Junxiang Chen
 9|08/06/2019|[Application of ML method on breast mammograms](https://pubs.rsna.org/doi/10.1148/radiol.2019182622) [Predicting Breast Cancer by Applying Deep Learning to Linked Health Records and Mammograms]| Brain
 10|08/13/2019|Survey paper on GAN | 
 11|08/20/2019|Application of ML method on COPD or lung images | Junxiang Chen
