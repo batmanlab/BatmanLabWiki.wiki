@@ -20,5 +20,5 @@
 4| 07/18/2019|Brain Pollack|
 5| 07/25/2019|Junxiang Chen|
 6| 08/01/2019|COPD Project|
-7|08/08/2019|Sumedha Singla - GAN Interpretability|
-8|08/15/2019|Yanwu Xu- NIPS paper|
+7|08/15/2019|Sumedha Singla - GAN Interpretability|
+8|08/22/2019|Yanwu Xu- NIPS paper|
