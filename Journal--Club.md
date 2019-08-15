@@ -37,6 +37,6 @@ Session| Date| Topic| Presenter|
 8|07/30/2019|[Deep Learning in Medical Image Registration: A Survey](https://arxiv.org/pdf/1903.02026.pdf)|Junxiang Chen
 9|08/06/2019|[Application of ML method on breast mammograms](https://pubs.rsna.org/doi/10.1148/radiol.2019182622) [Predicting Breast Cancer by Applying Deep Learning to Linked Health Records and Mammograms]| Brain
 10|08/13/2019|Survey paper on GAN | 
-11|08/20/2019|Application of ML method on COPD or lung images | Junxiang Chen
+11|08/20/2019|Application of ML method on COPD or lung images: 3D GAN | Junxiang Chen
 12|08/27/2019|Application paper on Drug embedding or Drug discovery | Ke Yu
 13|09/03/2019|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
