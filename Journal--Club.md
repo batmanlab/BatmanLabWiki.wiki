@@ -1,3 +1,7 @@
+# Paper Stack
+* Residual Flows for Invertible Generative Modeling
+* 
+
 # Agenda 
 **2019 Spring Semester**
 
