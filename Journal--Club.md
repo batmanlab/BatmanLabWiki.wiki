@@ -1,5 +1,5 @@
 # Paper Stack
-* Residual Flows for Invertible Generative Modeling
+* Invertible Residual Networks
 * 
 
 # Agenda 
