@@ -42,5 +42,5 @@ Session| Date| Topic| Presenter|
 9|08/06/2019|[Application of ML method on breast mammograms](https://pubs.rsna.org/doi/10.1148/radiol.2019182622) [Predicting Breast Cancer by Applying Deep Learning to Linked Health Records and Mammograms]| Brain
 10|08/13/2019|Survey paper on GAN | 
 11|08/20/2019|Application of ML method on COPD or lung images: 3D GAN | Junxiang Chen
-12|08/27/2019|Self-Attention Based Molecule Representation for Predicting Drug-Target Interaction (https://static1.squarespace.com/static/59d5ac1780bd5ef9c396eda6/t/5d472f63eebdc3000174efea/1564946292553/Shin.pdf) | Ke Yu
+12|08/27/2019|Self-Attention Based Molecule Representation for Predicting Drug-Target Interaction | Ke Yu
 13|09/03/2019|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
