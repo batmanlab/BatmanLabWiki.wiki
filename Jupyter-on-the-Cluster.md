@@ -1,3 +1,8 @@
+There are several ways to use Jupyter notebook on the cluster. The most convenient way is to use the so-called `OnDemand`:
+
+https://ondemand.bridges.psc.edu/pun/sys/dashboard
+
+
 ## Get an interactive session
 Follow the instruction here to get an interactive session:
 [Interactive Session on the Cluster](https://github.com/kayhan-batmanghelich/BatmanLab/wiki/How-to-work-with-Bridges-(PSC))
