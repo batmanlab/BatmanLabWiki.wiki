@@ -2,12 +2,14 @@ There are several ways to use Jupyter notebook on the cluster. The most convenie
 
 https://ondemand.bridges.psc.edu/pun/sys/dashboard
 
+In my experience, this method only works in Google Chrome. Also, sometimes it acts weird. So, it is good to know an alternative way.
+
 
 ## Get an interactive session
 Follow the instruction here to get an interactive session:
 [Interactive Session on the Cluster](https://github.com/kayhan-batmanghelich/BatmanLab/wiki/How-to-work-with-Bridges-(PSC))
 
-### set runtime directory, do not forget, otherwise you will get a runtime error!!!
+### set runtime directory, do not forget, otherwise, you will get a runtime error!!!
 ```
 export JUPYTER_RUNTIME_DIR=~/.jupyter
 ```
@@ -90,7 +92,7 @@ if [ -z $1 ]; then
 # Setup Jupyter rundir. Perhaps this step should move to a module.
 #		export JUPYTER_RUNTIME_DIR=~/.jupyter
 
-# change the directory, otherwise you are dumped into pwd
+# change the directory, otherwise, you are dumped into pwd
 #		cd ~/.jupyter
 
 # find the last port that someone used
