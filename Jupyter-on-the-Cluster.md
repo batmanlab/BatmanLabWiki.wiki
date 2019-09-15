@@ -1,10 +1,14 @@
+# OnDemand Approach
 There are several ways to use Jupyter notebook on the cluster. The most convenient way is to use the so-called `OnDemand`:
 
 https://ondemand.bridges.psc.edu/pun/sys/dashboard
 
 In my experience, this method only works in Google Chrome. Also, sometimes it acts weird. So, it is good to know an alternative way.
 
+## Using onDemand on Bridges
 
+
+# Direct Tunneling Approach
 ## Get an interactive session
 Follow the instruction here to get an interactive session:
 [Interactive Session on the Cluster](https://github.com/kayhan-batmanghelich/BatmanLab/wiki/How-to-work-with-Bridges-(PSC))
