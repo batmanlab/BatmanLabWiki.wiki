@@ -7,6 +7,17 @@ In my experience, this method only works in Google Chrome. Also, sometimes it ac
 
 ## Using onDemand on Bridges
 
+### CPU node
+
+To setup a CPU node this setting can be used:
+
+<img src="https://github.com/kayhan-batmanghelich/BatmanLab/blob/adding_img/commons/img/onDemand_CPU.png" width="340" height="450">
+
+### GPU node
+
+For a GPU node the following setting can be used:
+
+<img src="https://github.com/kayhan-batmanghelich/BatmanLab/blob/adding_img/commons/img/onDemand_GPU.png" width="340" height="450">
 
 # Direct Tunneling Approach
 ## Get an interactive session
