@@ -47,4 +47,4 @@ Session| Date| Topic| Presenter|
 Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
 1|10/15/2019|Bi-GAN|Li
-2||Bi-GAN|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
+2||Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
