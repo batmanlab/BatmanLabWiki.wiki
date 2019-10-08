@@ -1,7 +1,3 @@
-# Paper Stack
-* Invertible Residual Networks
-* 
-
 # Agenda 
 **2019 Spring Semester**
 
@@ -44,3 +40,9 @@ Session| Date| Topic| Presenter|
 11|08/20/2019|Application of ML method on COPD or lung images: 3D GAN | Junxiang Chen
 12|08/27/2019|[Self-Attention Based Molecule Representation for Predicting Drug-Target Interaction](https://static1.squarespace.com/static/59d5ac1780bd5ef9c396eda6/t/5d472f63eebdc3000174efea/1564946292553/Shin.pdf) | Ke Yu
 13|09/03/2019|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
+
+**2019 Summer Semester**
+
+Session| Date| Topic| Presenter|
+|:-------------| :------------- |:-------------| :-----|
+1|10/15/2019|Bi-GAN|Li
