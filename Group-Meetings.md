@@ -22,3 +22,8 @@
 6| 08/01/2019|COPD Project|
 7|08/15/2019|Sumedha Singla - GAN Interpretability|
 8|08/22/2019|Yanwu Xu- NIPS paper|
+
+
+**2019 Fall Semester**
+|:-------------| :------------- |:---------|
+1| 10/10/2019|COPD-Project Update|
