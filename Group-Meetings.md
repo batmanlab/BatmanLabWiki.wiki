@@ -1,3 +1,5 @@
+Timing: 4:00 p.m to 5:30 p.m
+
 **2019 Spring Semester**
 
 |Session| Date| Leader|
