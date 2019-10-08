@@ -26,5 +26,6 @@
 
 **2019 Fall Semester**
 
+|Session| Date| Leader|
 |:-------------| :------------- |:---------|
 1| 10/10/2019|COPD-Project Update|
