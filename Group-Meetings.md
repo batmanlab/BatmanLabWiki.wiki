@@ -31,4 +31,5 @@ Timing: 4:00 p.m to 5:30 p.m
 |Session| Date| Leader|Agenda
 |:-------------| :------------- |:---------|:---------|
 1| 10/10/2019|COPD-Project Update|
-2| 10/17/2019|COPD-Project Update| Sumedha, Yanwu: code release update; One paragraph and table from everyone for GPU need estimation (number of GPU/memory/run-time for each experiment, number of experiments in each project, number of projects in a year);  Junxiang: Results on the generation of lung images (GAN); Yanwu: Ideas on how to approach 3D GAN
+2| 10/17/2019|COPD-Project Update| Sumedha, Yanwu: code release update; One paragraph and table from everyone for GPU need estimation (number of GPU/memory/run-time for each experiment, number of experiments in each project, number of projects in a year);  Junxiang: Results on the generation of lung images (GAN); Yanwu: Ideas on how to approach 3D GAN; Li: 3d Registration results
+2| 10/24/2019|COPD-Project Update| Sumedha: TMI journal airway segmentation
