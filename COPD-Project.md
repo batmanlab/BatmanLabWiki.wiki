@@ -4,6 +4,7 @@
 * biGAN (Unsupervised, Deep Learning)
 * Self-supervised
 * Meta learning
+* 3d GAN
 
 ## Relate image-features to genetic/genomic (gene expression genotype) [Havard]
 
