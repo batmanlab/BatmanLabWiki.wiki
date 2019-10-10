@@ -13,6 +13,12 @@ Images
 │   |   |   |   |   _partialLungLabelMapBSpline_Iso1.5mm.nii.gz
 │   |   |   └───SuperVoxels
 │   |   |   |   |   _BSplineIso1.0mm_SuperVoxel_Param30mm.nii.gz  [fileDB_superVxl_Iso1.0mm_BSpline_INSP/EXP_Param30.csv]
+│   |   |   |   |   _BSplineIso1.0mm_sigma_smooth5.0_max_band5_nTheta16_nPhi16_FourierHOG.nii.gz  [fileDB_fhog_Iso1.0mm_BSpline_INSP/EXP_sigmaSmooth5.0_maxBand5_nTheta16_nPhi16.csv]
+│   |   |   |   |   _BSplineIso1.0mm_SuperVoxel_Param30mm_fHOG_Hist_Features.csv.gz  [fileDB_fhogHistFeatures_Iso1.0mm_BSpline_INSP/EXP_numSP30mm.csv]
+
+│           |   |   _Iso1.5mm_SuperVoxel_Param30mm.nii.gz  [fileDB_superVxl_Iso1.5mm_BSpline_INSP/EXP_Param30.csv]
+│   |   |   |   |   _Iso1.5mm_FourierHOG.nii.gz  [fileDB_1.5_FourierHOG_features.csv]
+│   |   |   |   |   _Iso1.5mm_FourierHOG_superVoxel.nii.gz  [fileDB_1.5_FourierHOG_superVoxel.csv]
 │   |   |   |   |    └───featureFiles
 │   |   |   |   |    |    └───HarilickFeatures
 │   |   |   |   |    |    |   |   _BSpline_Iso1.0mm_SuperVoxel_Param30mm_harilick_setting1.csv.gz  [fileDB_harilick_Iso1.0mm_INSP/EXP_numSP30mm_setting1_featureFiles.csv]
@@ -27,13 +33,7 @@ Images
 │   |   |   |   |    |    |   |   _Iso1.5mm_SuperVoxel_Param50mm_fHOG_Hist_Features.bin  [fileDB_fHOG_Hist_Param50mm_iso_1.5_INSP/EXP.csv]
 │   |   |   |   |    |    |   |   _Iso1.5mm_SuperVoxel_Param60mm_fHOG_Hist_Features.bin  [fileDB_fHOG_Hist_Param60mm_iso_1.5_INSP/EXP.csv]
 │   |   |   |   |    |    |   |   _Iso1.5mm_SuperVoxel_Param70mm_fHOG_Hist_Features.bin  [fileDB_fHOG_Hist_Param70mm_iso_1.5_INSP/EXP.csv]
-
-│   |   |   |   |   _BSplineIso1.0mm_sigma_smooth5.0_max_band5_nTheta16_nPhi16_FourierHOG.nii.gz  [fileDB_fhog_Iso1.0mm_BSpline_INSP/EXP_sigmaSmooth5.0_maxBand5_nTheta16_nPhi16.csv]
-│   |   |   |   |   _BSplineIso1.0mm_SuperVoxel_Param30mm_fHOG_Hist_Features.csv.gz  [fileDB_fhogHistFeatures_Iso1.0mm_BSpline_INSP/EXP_numSP30mm.csv]
-
-│           |   |   _Iso1.5mm_SuperVoxel_Param30mm.nii.gz  [fileDB_superVxl_Iso1.5mm_BSpline_INSP/EXP_Param30.csv]
-│   |   |   |   |   _Iso1.5mm_FourierHOG.nii.gz  [fileDB_1.5_FourierHOG_features.csv]
-│   |   |   |   |   _Iso1.5mm_FourierHOG_superVoxel.nii.gz  [fileDB_1.5_FourierHOG_superVoxel.csv]
+│   |   |   |   |    |    |   |   _Iso1.5mm_FourierHOG.bin  [fileDB_fHOG_Hist_iso_1.5_INSP/EXP.csv]
 │   |   |   |   |   └───monoSLIC
 │   |   |   |   |   |   _Iso1.5mm_SuperVoxel_numSP-800.nii.gz  [fileDB_numSP-800.csv]
 │   |   |   |   |   |   _Iso1.5mm_SuperVoxel_numSP-700.nii.gz  [fileDB_numSP-700.csv]
