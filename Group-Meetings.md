@@ -31,3 +31,4 @@ Timing: 4:00 p.m to 5:30 p.m
 |Session| Date| Leader|
 |:-------------| :------------- |:---------|
 1| 10/10/2019|COPD-Project Update|
+2| 10/17/2019|COPD-Project Update| Sumedha, Yanwu: code release update; One paragraph and table from everyone for GPU need estimation (number of GPU/memory/run-time for each experiment, number of experiments in each project, number of projects in a year);  
