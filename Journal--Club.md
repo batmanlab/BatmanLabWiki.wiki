@@ -48,5 +48,5 @@ Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
 1|10/15/2019|Bi-GAN|Li
 2|10/22/2019|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
-3|10/29/2019|Domain Transfer|Yanwu Xu
+3|10/29/2019|Application with few-shot: Learning to Compare: Relation Network for Few-Shot Learning|Yanwu Xu
 4|11/05/2019|Models Genesis: Generic Autodidactic Models for 3D Medical Image Analysis|Brian
