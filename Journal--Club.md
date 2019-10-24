@@ -51,4 +51,5 @@ Session| Date| Topic| Presenter|
 3|10/29/2019|||
 4|11/05/2019|Models Genesis: Generic Autodidactic Models for 3D Medical Image Analysis|Brian
 5|11/12/2019|[link](https://arxiv.org/pdf/1906.06796.pdf) ASAC: Active Sensing using Actor-Critic models| Ke Yu
-5||Application with few-shot: Learning to Compare: Relation Network for Few-Shot Learning|Yanwu Xu
+6|11/19/2019|Practise talk| Yanwu
+7||Application with few-shot: Learning to Compare: Relation Network for Few-Shot Learning|Yanwu Xu
