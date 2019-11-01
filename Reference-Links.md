@@ -6,3 +6,4 @@
 6. Chest Imaging Platform: [CIP](https://github.com/acil-bwh/ChestImagingPlatform)
 7. Basis (Matlab code compilation and compatibility): [BASIS](https://github.com/cmake-basis/BASIS)
 8. [Cerebellar Atlas Data](https://osf.io/f45gu/)
+9. Edit bib [Biblatex Checker](https://biblatex-linter.herokuapp.com/)
