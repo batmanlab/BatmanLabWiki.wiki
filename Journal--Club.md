@@ -53,3 +53,5 @@ Session| Date| Topic| Presenter|
 5|11/12/2019|[link](https://arxiv.org/pdf/1906.06796.pdf) ASAC: Active Sensing using Actor-Critic models| Ke Yu
 6|11/19/2019|Poster and talk| Yanwu
 7||Application with few-shot: Learning to Compare: Relation Network for Few-Shot Learning|Yanwu Xu
+8||Seeing What a GAN Cannot Generate|
+9||Learning Data Manipulation for Augmentation and Weighting|
