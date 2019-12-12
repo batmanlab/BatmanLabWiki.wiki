@@ -35,3 +35,4 @@ Timing: 4:00 p.m to 5:30 p.m
 2| 10/24/2019|CICLR paper Update| Sumedha: Results for interpretable GAN
 3| 10/31/2019|COPD-Project Update| Junxiang: Results on the generation of lung images (GAN); Yanwu: Ideas on how to approach 3D GAN; Li: 3d Registration results
 3|11/14/2019| Poster and slides|Yanwu
+14|12/12/2019| Comprehensive Exam Practice|Sumedha (2pm)
