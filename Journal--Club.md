@@ -1,4 +1,22 @@
-Timing: 12:00 to 2:00 p.m
+Timing: Friday 10:00 to 12:00 p.m
+
+**2020 Spring Semester**
+
+Session| Date| Topic| Presenter|
+|:-------------| :------------- |:-------------| :-----|
+1|1/10/2020|What GAN cannot see|Sumedha
+2|1/17/2020|Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation|Brian
+3|1/24/2020|Diagnosis-Guided Multi-modal Feature Selection for Prognosis Prediction of Lung Squamous Cell Carcinoma|Li
+4|1/31/2020|?| Junxiang Chen
+5|2/7/2020|-|AAAI
+6|2/14/2020|Job Talk| Job Talk
+7|2/21/2020|?| Ke
+8|2/28/2020|-| MICCAI
+9|3/6/2020|?|Yanwu
+10|3/13/2020|YOUR CLASSIFIER IS SECRETLY AN ENERGY BASED MODEL AND YOU SHOULD TREAT IT LIKE ONE |Sumedha
+
+
+
 # Agenda 
 **2019 Spring Semester**
 
@@ -45,6 +63,8 @@ Session| Date| Topic| Presenter|
 **2019 Summer Semester**
 
 Session| Date| Topic| Presenter|
+
+
 |:-------------| :------------- |:-------------| :-----|
 1|10/15/2019|Bi-GAN|Li
 2|10/22/2019|Total Airway Count on Computed Tomography and the Risk of Chronic Obstructive Pulmonary Disease Progression. Findings from a Population-based Study | Sumedha Singla
@@ -55,3 +75,7 @@ Session| Date| Topic| Presenter|
 7||Application with few-shot: Learning to Compare: Relation Network for Few-Shot Learning|Yanwu Xu
 8||Seeing What a GAN Cannot Generate|
 9||Learning Data Manipulation for Augmentation and Weighting|
+
+
+
+
