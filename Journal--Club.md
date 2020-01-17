@@ -4,7 +4,7 @@ Timing: Friday 10:00 to 12:00 p.m
 
 Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
-1|1/10/2020|What GAN cannot see|Sumedha
+1|1/10/2020|Seeing What a GAN Cannot Generate|Sumedha
 2|1/17/2020|Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation|Brian
 3|1/24/2020|Diagnosis-Guided Multi-modal Feature Selection for Prognosis Prediction of Lung Squamous Cell Carcinoma|Li
 4|1/31/2020|?| Junxiang Chen
