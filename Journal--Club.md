@@ -7,7 +7,7 @@ Session| Date| Topic| Presenter|
 1|1/10/2020|Seeing What a GAN Cannot Generate|Sumedha
 2|1/17/2020|Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation|Brian
 3|1/24/2020|Diagnosis-Guided Multi-modal Feature Selection for Prognosis Prediction of Lung Squamous Cell Carcinoma|Li
-4|1/31/2020|?| Junxiang Chen
+4|1/31/2020|Practice Job Talk| Forough
 5|2/7/2020|-|AAAI
 6|2/14/2020|Job Talk| Job Talk
 7|2/21/2020|?| Ke
