@@ -8,13 +8,11 @@ Session| Date| Topic| Presenter|
 2|1/17/2020|Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation|Brian
 3|1/24/2020|Diagnosis-Guided Multi-modal Feature Selection for Prognosis Prediction of Lung Squamous Cell Carcinoma|Li
 4|1/31/2020|Practice Job Talk| Forough
-5|2/7/2020|-|AAAI
-6|2/14/2020|Job Talk| Job Talk
-7|2/21/2020|?| Ke
-8|2/28/2020|-| MICCAI
-9|3/6/2020|?|Yanwu
-10|3/13/2020|YOUR CLASSIFIER IS SECRETLY AN ENERGY BASED MODEL AND YOU SHOULD TREAT IT LIKE ONE |Sumedha
-11| | AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning| 
+5|4/3/2020|Weakly Supervised|Yanwu
+6|4/10/2020|YOUR CLASSIFIER IS SECRETLY AN ENERGY BASED MODEL AND YOU SHOULD TREAT IT LIKE ONE |Sumedha
+7|4/17/2020| Graph NN| Ke
+8|4/24/2020|DenseNet regression or RL method to improve training| Brian
+9|5/1/2020| AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning| Juanxiang
 
 
 # Agenda 
