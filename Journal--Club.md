@@ -14,7 +14,7 @@ Session| Date| Topic| Presenter|
 8|2/28/2020|-| MICCAI
 9|3/6/2020|?|Yanwu
 10|3/13/2020|YOUR CLASSIFIER IS SECRETLY AN ENERGY BASED MODEL AND YOU SHOULD TREAT IT LIKE ONE |Sumedha
-
+11| | AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning| 
 
 
 # Agenda 
