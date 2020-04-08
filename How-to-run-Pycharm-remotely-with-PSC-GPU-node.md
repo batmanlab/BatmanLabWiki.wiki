@@ -1,0 +1,36 @@
+
+
+## 1. Interacting with a GPU node in PSC
+
+'''
+interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:1 -t 8:00:00
+'''
+
+Assume we get a GPU location at dgpu003
+
+## 2. Building a double tunnel from the local machine to the remote GPU nodes
+
+Open another terminal on your local machine and do the following:
+
+'''
+ssh -L localhost:9996:localhost:9995 username@pghbio.bridges.psc.edu
+'''
+
+‘’‘
+ssh -L localhost:9995:localhost:22 dgpu003
+’‘’
+
+## 3. Setting Pycharm
+
+For macos, go to the Preferences:Project: Project Interpreter: 
+
+Click the 'gear' icon and then 'add ...'
+
+In the left menu bar choose 'SSH Interpreter' and then choose the 'New server configuration'
+
+Host: localhost; Port 9996 (be consistent with the port as the one above)
+Username: 'your psc user name'
+
+Done!
+
+Be careful when you configure the remote projection folder and the local folder dir.
