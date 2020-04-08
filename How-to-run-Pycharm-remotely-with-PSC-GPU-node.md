@@ -31,6 +31,8 @@ In the left menu bar choose 'SSH Interpreter' and then choose the 'New server co
 Host: localhost; Port 9996 (be consistent with the port as the one above)
 Username: 'your psc user name'
 
+Then go to the following pop window type your psc password.
+
 Done!
 
 Be careful when you configure the remote projection folder and the local folder dir.
