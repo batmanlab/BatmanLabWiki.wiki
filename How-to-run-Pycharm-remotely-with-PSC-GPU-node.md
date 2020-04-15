@@ -51,4 +51,5 @@ ssh -L localhost:9995:localhost:22 dgpu001
 4. Choose a Python interpreter installed on PSC. 
 ![image](https://user-images.githubusercontent.com/8482358/79359271-6346a580-7f10-11ea-956f-2372f993efbc.png)
 
-## 6. Setup remote project folder.
+## 6. Setup a remote project folder.
+You can also configure a mapping from your local project folder to a remote project folder on PSC. These two folders will be automatically synced. 
