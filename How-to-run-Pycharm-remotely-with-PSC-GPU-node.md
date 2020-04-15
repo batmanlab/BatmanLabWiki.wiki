@@ -1,8 +1,8 @@
 ## 1. Log in PSC. 
-Command:
+Command: 
 ssh USERNAME@pghbio.bridges.psc.edu
 
-Note:
+Note: 
 The account you should use is your PSC account, not your XSEDE account that uses port 2222. 
 
 Example:
