@@ -19,18 +19,18 @@ Example: \
 ![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
 
 ## 3. Build the first SSH tunnel.
-Command:
+Command: \
 ssh -L localhost:9996:localhost:9995 USERNAME@pghbio.bridges.psc.edu
 
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79354970-19a78c00-7f0b-11ea-849d-779a000df612.png)
 
 ## 4. Build the second SSH tunnel.
-Command:
+Command: \
 ssh -L localhost:9995:localhost:22 dgpu001 
 
-Note:
-
+Note: \
+Use the same GPU node name as in Step 2.
 
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79355393-95a1d400-7f0b-11ea-9340-99f253ed3108.png)
