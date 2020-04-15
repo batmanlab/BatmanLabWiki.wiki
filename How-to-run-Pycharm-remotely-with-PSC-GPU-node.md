@@ -9,6 +9,15 @@ interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1 -t 08:00:00
 
 You should see the login node changed to a GPU node in your terminal. 
 ![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
+
+## 3. Build the first tunnel from the local machine to the remote GPU node.
+Command:
+ssh -L localhost:9996:localhost:9995 USERNAME@pghbio.bridges.psc.edu
+
+Example:
+![image](https://user-images.githubusercontent.com/8482358/79354970-19a78c00-7f0b-11ea-849d-779a000df612.png)
+
+## 4. Build the second tunnel from the local 
 ## 1. Interacting with a GPU node in PSC
 
 '''
