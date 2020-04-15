@@ -4,7 +4,7 @@ Please note that the account you should use is your PSC account, not your XSEDE 
 ![image](https://user-images.githubusercontent.com/8482358/79353217-c59ba800-7f08-11ea-8545-a1c364c9aed1.png)
 
 ## 2. Interact with a GPU node on PSC
-Command: 'interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:1 -t 8:00:00'
+Command: interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:1 -t 8:00:00
 
 ## 1. Interacting with a GPU node in PSC
 
