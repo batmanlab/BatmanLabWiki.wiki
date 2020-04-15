@@ -22,6 +22,9 @@ Example: \
 Command: \
 ssh -L localhost:9996:localhost:9995 USERNAME@pghbio.bridges.psc.edu
 
+Note:
+Again, you need to use your PSC account password.
+
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79356373-dea65800-7f0c-11ea-86af-5a1bc9f4e828.png)
 
