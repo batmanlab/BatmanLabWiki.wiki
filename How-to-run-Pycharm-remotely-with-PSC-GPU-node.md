@@ -39,8 +39,14 @@ Example:
 
 2. Select 'SSH Interpreter' from the menu on the left, choose 'New server configuration'. 
 ![image](https://user-images.githubusercontent.com/8482358/79357421-ff22e200-7f0d-11ea-9104-afa1798632c3.png)
-Note: \
-Use the same GPU node name as in Step 2.
+
+Host: localhost; 
+Port 9996 (this should be the same as the first port used in Step 3.)
+Username: PSC username.
+
+Example:
+![image](https://user-images.githubusercontent.com/8482358/79357934-a273f700-7f0e-11ea-92bf-dd2f176d3693.png)
+
 
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79355393-95a1d400-7f0b-11ea-9340-99f253ed3108.png)
@@ -72,13 +78,6 @@ For macos, go to the Preferences:Project: Project Interpreter:
 
 Click the 'gear' icon and then 'add ...'
 
-In the left menu bar choose 'SSH Interpreter' and then choose the 'New server configuration'.
-Host: localhost; 
-Port 9996 (this should be the same as the first port used in Step 3.)
-Username: PSC username.
-
-Example:
-![image](https://user-images.githubusercontent.com/8482358/79357934-a273f700-7f0e-11ea-92bf-dd2f176d3693.png)
 
 Then go to the following pop window type your psc password.
 
