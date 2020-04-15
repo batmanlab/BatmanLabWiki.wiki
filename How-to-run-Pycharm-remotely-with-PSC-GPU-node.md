@@ -5,8 +5,10 @@ Please note that the account you should use is your PSC account, not your XSEDE 
 
 ## 2. Interact with a GPU node on PSC
 Command: 
-interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:1 -t 8:00:00
+interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1 -t 08:00:00
 
+You should see the login node changed to a GPU node in your terminal. 
+![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
 ## 1. Interacting with a GPU node in PSC
 
 '''
