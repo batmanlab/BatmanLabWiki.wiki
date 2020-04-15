@@ -1,5 +1,5 @@
 ## 1. Log in PSC. 
-Command: 
+Command: \\
 ssh USERNAME@pghbio.bridges.psc.edu
 
 Note: 
