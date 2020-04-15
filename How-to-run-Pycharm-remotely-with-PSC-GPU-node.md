@@ -12,8 +12,8 @@ Example: \
 Command: \
 interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1 -t 08:00:00
 
-Note:
-The login node should be changed to a GPU node.
+Note: \
+Remember the GPU node name.
 
 Example: \
 ![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
