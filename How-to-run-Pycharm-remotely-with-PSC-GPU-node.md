@@ -2,17 +2,20 @@
 Command: \
 ssh USERNAME@pghbio.bridges.psc.edu
 
-Note: 
+Note: \
 The account you should use is your PSC account, not your XSEDE account that uses port 2222. 
 
-Example:
+Example: \
 ![image](https://user-images.githubusercontent.com/8482358/79353217-c59ba800-7f08-11ea-8545-a1c364c9aed1.png)
 
 ## 2. Interact with a GPU node on PSC
-Command: 
+Command: \
 interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1 -t 08:00:00
 
-You should see the login node changed to a GPU node in your terminal. 
+Note:
+The login node should be changed to a GPU node.
+
+Example: \
 ![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
 
 ## 3. Build the first SSH tunnel.
