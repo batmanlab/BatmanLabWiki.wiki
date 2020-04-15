@@ -1,6 +1,11 @@
 ## 1. Log in PSC. 
+Command:
+ssh USERNAME@pghbio.bridges.psc.edu
 
-Please note that the account you should use is your PSC account, not your XSEDE account that uses port 2222. Below is an example with username = 'yuke'
+Note:
+The account you should use is your PSC account, not your XSEDE account that uses port 2222. 
+
+Example:
 ![image](https://user-images.githubusercontent.com/8482358/79353217-c59ba800-7f08-11ea-8545-a1c364c9aed1.png)
 
 ## 2. Interact with a GPU node on PSC
@@ -10,14 +15,24 @@ interact -A bi561ip -p DBMI-GPU --gres=gpu:p100:1 -N 1 -t 08:00:00
 You should see the login node changed to a GPU node in your terminal. 
 ![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
 
-## 3. Build the first tunnel from the local machine to the remote GPU node.
+## 3. Build the first SSH tunnel.
 Command:
 ssh -L localhost:9996:localhost:9995 USERNAME@pghbio.bridges.psc.edu
 
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79354970-19a78c00-7f0b-11ea-849d-779a000df612.png)
 
-## 4. Build the second tunnel from the local 
+## 4. Build the second SSH tunnel.
+Command:
+ssh -L localhost:9995:localhost:22 dgpu001 
+
+Note:
+
+
+Example:
+![image](https://user-images.githubusercontent.com/8482358/79355393-95a1d400-7f0b-11ea-9340-99f253ed3108.png)
+
+
 ## 1. Interacting with a GPU node in PSC
 
 '''
