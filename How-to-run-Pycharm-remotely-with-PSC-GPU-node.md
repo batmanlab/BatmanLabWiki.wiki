@@ -37,13 +37,18 @@ ssh -L localhost:9995:localhost:22 dgpu001
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79357111-92a7e300-7f0d-11ea-85e2-822543be310c.png)
 
-2. Select 'SSH Interpreter' from the menu on the left, choose 'New server configuration'. \
-* Host: localhost \
-* Port 9996 (this should be the same as the first port used in Step 3) \
-* Username: PSC username \
+2. Select 'SSH Interpreter' from the menu on the left, choose 'New server configuration'. 
+* Host: localhost 
+* Port 9996 (this should be the same as the first port used in Step 3) 
+* Username: PSC username 
 
 Example:
 ![image](https://user-images.githubusercontent.com/8482358/79357934-a273f700-7f0e-11ea-92bf-dd2f176d3693.png)
+
+3. Enter your PSC password. 
+
+Example:
+![image](https://user-images.githubusercontent.com/8482358/79358868-cbe15280-7f0f-11ea-99fa-03ae31c8dd2a.png)
 
 ## 1. Interacting with a GPU node in PSC
 
