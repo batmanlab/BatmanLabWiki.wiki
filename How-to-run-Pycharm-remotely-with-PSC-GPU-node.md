@@ -23,7 +23,7 @@ Command: \
 ssh -L localhost:9996:localhost:9995 USERNAME@pghbio.bridges.psc.edu
 
 Example:
-![image](https://user-images.githubusercontent.com/8482358/79354970-19a78c00-7f0b-11ea-849d-779a000df612.png)
+![image](https://user-images.githubusercontent.com/8482358/79356373-dea65800-7f0c-11ea-86af-5a1bc9f4e828.png)
 
 ## 4. Build the second SSH tunnel.
 Command: \
