@@ -32,6 +32,11 @@ Example:
 Command: \
 ssh -L localhost:9995:localhost:22 dgpu001 
 
+## 5. 
+Open PyCharm, go to the 'Preference' menu and select 'Python Interpreter'. Click on the gear icon to 'Add' a new interpreter. 
+Example:
+![image](https://user-images.githubusercontent.com/8482358/79357111-92a7e300-7f0d-11ea-85e2-822543be310c.png)
+
 Note: \
 Use the same GPU node name as in Step 2.
 
