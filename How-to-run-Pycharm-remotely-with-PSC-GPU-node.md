@@ -1,6 +1,7 @@
-## 1. Log in PSC. Please note that you need to use your PSC account, not your XSEDE account that uses port 2222.
-![image](https://user-images.githubusercontent.com/8482358/79352773-44dcac00-7f08-11ea-9474-641faa6f44e8.png)
+## 1. Log in PSC. 
 
+Please note that you need to use your PSC account, not your XSEDE account that uses port 2222.
+![image](https://user-images.githubusercontent.com/8482358/79353217-c59ba800-7f08-11ea-8545-a1c364c9aed1.png)
 
 
 
