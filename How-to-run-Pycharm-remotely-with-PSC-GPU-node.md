@@ -1,9 +1,10 @@
 ## 1. Log in PSC. 
 
-Please note that you need to use your PSC account, not your XSEDE account that uses port 2222.
+Please note that the account you should use is your PSC account, not your XSEDE account that uses port 2222. Below is an example with username = 'yuke'
 ![image](https://user-images.githubusercontent.com/8482358/79353217-c59ba800-7f08-11ea-8545-a1c364c9aed1.png)
 
-
+## 2. Interact with a GPU node on PSC
+Command: '''interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:1 -t 8:00:00'''
 
 ## 1. Interacting with a GPU node in PSC
 
