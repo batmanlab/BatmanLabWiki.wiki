@@ -34,7 +34,7 @@ ssh -L localhost:9995:localhost:22 dgpu001
 
 ## 5. Configure PyCharm
 1. Open PyCharm, go to the 'Preference' menu and select 'Python Interpreter'. Click on the gear icon to 'Add' a new interpreter. 
-Example:
+
 ![image](https://user-images.githubusercontent.com/8482358/79357111-92a7e300-7f0d-11ea-85e2-822543be310c.png)
 
 2. Select 'SSH Interpreter' from the menu on the left, choose 'New server configuration'. 
@@ -42,43 +42,13 @@ Example:
 * Port 9996 (this should be the same as the first port used in Step 3) 
 * Username: PSC username 
 
-Example:
 ![image](https://user-images.githubusercontent.com/8482358/79357934-a273f700-7f0e-11ea-92bf-dd2f176d3693.png)
 
 3. Enter your PSC password. 
 
-Example:
 ![image](https://user-images.githubusercontent.com/8482358/79358868-cbe15280-7f0f-11ea-99fa-03ae31c8dd2a.png)
 
-## 1. Interacting with a GPU node in PSC
+4. Choose a Python interpreter installed on PSC. 
+![image](https://user-images.githubusercontent.com/8482358/79359271-6346a580-7f10-11ea-956f-2372f993efbc.png)
 
-'''
-interact -A bi561ip -p DBMI-GPU --gres=gpu:titan-xp:1 -t 8:00:00
-'''
-
-Assume we get a GPU location at dgpu003
-
-## 2. Building a double tunnel from the local machine to the remote GPU nodes
-
-Open another terminal on your local machine and do the following:
-
-'''
-ssh -L localhost:9996:localhost:9995 username@pghbio.bridges.psc.edu
-'''
-
-‘’‘
-ssh -L localhost:9995:localhost:22 dgpu003
-’‘’
-
-## 3. Setting Pycharm
-
-For macos, go to the Preferences:Project: Project Interpreter: 
-
-Click the 'gear' icon and then 'add ...'
-
-
-Then go to the following pop window type your psc password.
-
-Done!
-
-Be careful when you configure the remote projection folder and the local folder dir.
+## 6. Setup remote project folder.
