@@ -14,7 +14,8 @@ Session| Date| Topic| Presenter|
 8|4/24/2020|DenseNet regression or RL method to improve training| Brian
 9|5/1/2020| AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning| Juanxiang
 10|5/8/2020| Weakly-supervised | Yanwu Xu
-10|5/15/2020| self-supervised | Sun Li
+11|5/15/2020| Self-supervised | Sun Li
+12|5/22/2020| Causal Inference | Sumedha
 
 
 # Agenda 
