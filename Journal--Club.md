@@ -11,12 +11,16 @@ Session| Date| Topic| Presenter|
 5|4/3/2020|Weakly Supervised|Yanwu
 6|4/10/2020|YOUR CLASSIFIER IS SECRETLY AN ENERGY BASED MODEL AND YOU SHOULD TREAT IT LIKE ONE |Sumedha
 7|4/17/2020| Graph NN| Ke
-8|4/24/2020|DenseNet regression or RL method to improve training| Brian
+8|4/24/2020|AutoAugment| Brian
 9|5/1/2020| AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning| Juanxiang
 10|5/8/2020| Weakly-supervised | Yanwu Xu
 11|5/15/2020| Self-supervised | Sun Li
 12|5/22/2020| Causal Inference | Sumedha
 13|5/29/2020| Equivariant Networks | Rohit
+14|6/5/2020| Something Applied| Ke
+15|6/12/2020| Something Applied| Brian
+
+
 
 
 
