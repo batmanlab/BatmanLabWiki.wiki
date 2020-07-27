@@ -19,8 +19,9 @@ Session| Date| Topic| Presenter|
 13|5/29/2020| Equivariant Networks | Rohit
 14|6/5/2020| Something Applied| Ke
 15|6/12/2020| Something Applied| Brian
-
-
+16|||Yanwu Xu
+17|||Sun Li
+18|7/31/2020|Deep Image Prior| Rohit
 
 
 
