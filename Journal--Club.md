@@ -22,6 +22,8 @@ Session| Date| Topic| Presenter|
 16|||Yanwu Xu
 17|||Sun Li
 18|7/31/2020|Deep Image Prior| Rohit
+14|8/21/2020| Undecided| Ke
+
 
 
 
