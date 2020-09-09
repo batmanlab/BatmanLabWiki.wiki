@@ -22,12 +22,11 @@ Session| Date| Topic| Presenter|
 11|5/15/2020| Self-supervised | Sun Li
 12|5/22/2020| Causal Inference | Sumedha
 13|5/29/2020| Equivariant Networks | Rohit
-14|6/5/2020| Something Applied| Ke
+14|6/5/2020| Self-supervised learning for medical image analysis using image context restoration| Ke
 15|6/12/2020| Something Applied| Brian
 16|||Yanwu Xu
 17|||Sun Li
 18|7/31/2020|Deep Image Prior| Rohit
-14|8/21/2020| Undecided| Ke
 
 
 
