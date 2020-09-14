@@ -6,7 +6,7 @@ Session| Date| Topic| Presenter|
 2|9/25/2020|TDB|Sumedha
 3|10/9/2020|TDB|Yanwu
 4|10/23/2020|Implicit Function|Brian
-4|11/6/2020|TDB|Li
+5|11/6/2020|TDB|Li
 
 
 **2020 Spring Semester**
