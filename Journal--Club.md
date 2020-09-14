@@ -3,7 +3,7 @@ Timing: Friday 10:00 to 12:00 p.m
 Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
 1|9/11/2020| [Self-supervision with Superpixels: Training Few-shot Medical Image Segmentation without Annotation](https://arxiv.org/pdf/2007.09886.pdf)| Ke
-2|9/25/2020|TDB|Sumedha
+2|9/25/2020|Shapley values for explanation|Sumedha
 3|10/9/2020|TDB|Yanwu
 4|10/23/2020|Implicit Function|Brian
 5|11/6/2020|TDB|Li
