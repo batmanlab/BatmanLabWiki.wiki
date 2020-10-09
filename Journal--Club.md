@@ -6,7 +6,7 @@ Session| Date| Topic| Presenter|
 2|9/25/2020|Shapley values for explanation|Sumedha
 3|10/9/2020|TDB|Yanwu
 4|10/23/2020|MICCAI 2020 Rohit Awards|Rohit
-5|10/26/2020|(Special Monday Session) MICCAI 2020 Sumedha Awards|Sumedha
+5|10/26/2020|(Special Monday Session) MICCAI 2020 Sumedha/Li/Ke Awards|Sumedha/Li/Ke
 6|11/6/2020|Implicit Function|Brian
 7|11/20/2020|TDB|Li
 
