@@ -109,3 +109,35 @@ jupyter notebook
 #SBATCH --mail-type=ALL
 
 #SBATCH --mail-user=singla
+
+
+# Bridge Reservation
+For large jobs and to escape the high wait-time in queues, PSC allows us to reserve nodes. By reserving, those nodes will be explicitly allocated to the user for a designated amount of time. 
+
+To request a reservation, send an email to bridges@psc.edu with the below details
+
+* Name:	
+* Email:	
+* Account id:	Example _ac5616p_
+* Why do you need this reservation:	
+* RM nodes (128 GB):	
+* GPU (K80):	
+* GPU (P100):
+* GPU-AI (volta16):
+* GPU-AI (volta32):	
+* LSM (3TB):	
+* ESM (12TB):	
+* Start date:	
+* Start time:	
+* End date:	
+* End time:	
+
+To use the reservation in interactive mode
+
+```
+interact -p GPU-AI  -t 8:00:00 --egress --gres=gpu:volta16:1 -A ac5616p -R reservation_name
+```
+To use the reservation in batch mode
+```
+--res reservation_name
+```
