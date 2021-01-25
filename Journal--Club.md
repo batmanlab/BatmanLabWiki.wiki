@@ -1,4 +1,20 @@
 Timing: Friday 10:00 to 12:00 p.m
+**2021 Spring Semester**
+Session| Date| Topic| Application|Presenter|
+|:-------------| :------------- |:-------------| :-----|:-----|
+1|1/29/2021| [Causal Learning]||Kayhan
+2|2/12/2021| [Causal Graph: Hernan and Robins (2019), Chapter 6]||Li, Kayhan
+3|2/26/2021| [Unmeasured confounders](https://ftp.cs.ucla.edu/pub/stat_ser/r350.pdf)| |Brian, Max
+4|3/12/2021| [Adjustments: Hernan and Robins (2019), Chapter 7]()| |Max, Junxiang
+4|3/26/2021| [Estimating causal effects: Hernan and Robins (2019), Chapters 11-15]()| | Sumedha, Nihal
+5|4/9/2021| [Counterfactual: section 3.4 ](https://ftp.cs.ucla.edu/pub/stat_ser/r350.pdf)| | Ke, Rohit
+6|4/23/2021| [Learning causal graph/structures: Lecture notes ]()| |Yanwu
+
+
+
+
+
+Timing: Friday 10:00 to 12:00 p.m
 **2020 Fall Semester**
 Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
