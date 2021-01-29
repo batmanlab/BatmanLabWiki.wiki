@@ -7,8 +7,10 @@ Session| Date| Topic| Application|Presenter|
 3|2/26/2021| [Unmeasured confounders](https://ftp.cs.ucla.edu/pub/stat_ser/r350.pdf)| |Brian, Max
 4|3/12/2021| [Adjustments: Hernan and Robins (2019), Chapter 7]()| |Max, Junxiang
 4|3/26/2021| [Estimating causal effects: Hernan and Robins (2019), Chapters 11-15]()| | Sumedha, Nihal
-5|4/9/2021| [Counterfactual: section 3.4 ](https://ftp.cs.ucla.edu/pub/stat_ser/r350.pdf)| | Ke, Rohit
-6|4/23/2021| [Learning causal graph/structures: Lecture notes ]()| |Yanwu
+5|4/9/2021| [Mediation Analysis]()| | 
+6|4/23/2021| [Counterfactual: section 3.4 ](https://ftp.cs.ucla.edu/pub/stat_ser/r350.pdf)| | Ke, Rohit
+7|5/7/2021| [Learning causal graph/structures: Lecture notes ]()| |Yanwu
+7|5/21/2021| [Causal inspired machine learning ]()| |
 
 
 
