@@ -16,11 +16,11 @@ Note: \
 Write down the GPU node name (e.g., v001).
 
 Example: \
-![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
+![image](https://user-images.githubusercontent.com/8482358/112039127-0f7a0e80-8b1a-11eb-9f0b-46fbe3ae32ec.png)
 
 ## 3. Build the first SSH tunnel.
 Command: \
-ssh -L localhost:9996:localhost:9995 USERNAME@pghbio.bridges.psc.edu
+ssh -L localhost:9996:localhost:9995 USERNAMEe@br011.bridges2.psc.edu
 
 Note:
 Again, you need to use your PSC account password.
