@@ -30,7 +30,7 @@ Example:
 
 ## 4. Build the second SSH tunnel.
 Command: \
-ssh -L localhost:9995:localhost:22 dgpu001 
+ssh -L localhost:9995:localhost:22 v001 
 
 ## 5. Configure PyCharm
 1. Open PyCharm, go to the 'Preference' menu and select 'Python Interpreter'. Click on the gear icon to 'Add' a new interpreter. 
