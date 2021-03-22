@@ -19,14 +19,14 @@ Example: \
 ![image](https://user-images.githubusercontent.com/8482358/112039127-0f7a0e80-8b1a-11eb-9f0b-46fbe3ae32ec.png)
 
 ## 3. Build the first SSH tunnel.
-Command: \
+Open a new terminal window and type in the command: \
 ssh -L localhost:9996:localhost:9995 USERNAMEe@br011.bridges2.psc.edu
 
 Note:
 Again, you need to use your PSC account password.
 
 Example:
-![image](https://user-images.githubusercontent.com/8482358/79356373-dea65800-7f0c-11ea-86af-5a1bc9f4e828.png)
+![image](https://user-images.githubusercontent.com/8482358/112039445-6d0e5b00-8b1a-11eb-8541-80b4fa878694.png)
 
 ## 4. Build the second SSH tunnel.
 Command: \
