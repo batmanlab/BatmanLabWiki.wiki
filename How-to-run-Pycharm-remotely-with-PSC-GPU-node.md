@@ -6,14 +6,14 @@ Note: \
 You need to specify the node name, e.g., br011. The account you should use is your PSC account, not your XSEDE account that uses port 2222. 
 
 Example: \
-![image](https://user-images.githubusercontent.com/8482358/112038846-b8743980-8b19-11eb-9a02-0c68a65f6fd2.png)
+![image](https://user-images.githubusercontent.com/8482358/112038950-d5a90800-8b19-11eb-9a2c-d45bc2423ec2.png)
 
-## 2. Interact with a GPU node on PSC
+## 2. Interact with a GPU node on bridges2
 Command: \
 interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00
 
 Note: \
-Write down the GPU node name (e.g., dgpu001).
+Write down the GPU node name (e.g., v001).
 
 Example: \
 ![image](https://user-images.githubusercontent.com/8482358/79354287-35f6f900-7f0a-11ea-9748-45f1fdd573b0.png)
