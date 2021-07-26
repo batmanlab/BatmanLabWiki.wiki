@@ -1,3 +1,24 @@
+Timing: Monday 11:00 a.m to 1:00 p.m
+
+**2021 Summer Semester**
+
+|Session| Date| Leader|Project
+|:-------------| :------------- |:---------|:---------|
+1| 08/02/2021| Sumedha-Nihal-Shantanu| UAI briefing
+2| 08/09/2021|Sumedha| Counterfactual Explanation - TMI Journal
+3| 08/16/2021|Li| 3D GAN - TMI Journal
+4| 08/23/2021|Ying Si| Segmentation - Master's project
+5| 08/30/2021|Sumedha| MICCAI - Concept-based Explanation
+6| 09/6/2021|Rohit| MICCAI- Self-supervised vessel segmentation
+7| 09/13/2021|Junxiang|COPD project
+8| 09/20/2021| Max| Combat project
+9| 09/27/2021| Yanwu| Domain adaptation for segmentation
+9| 10/04/2021| Nihal| Using explanation to improve model calibration and uncertainty
+10| 10/11/2021|Ke| 
+11| 10/18/2021|Shantanu| 
+
+
+
 Timing: 4:00 p.m to 5:30 p.m
 
 **2019 Spring Semester**
