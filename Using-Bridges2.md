@@ -42,9 +42,9 @@ interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00
 * `-t`: time (8 hours max limit)
 * `-N`: number of nodes
 * `--ntasks-per-node`: Number of cores to allocate per node [set this value high if you are running into memory issues]
-* `--gres:gpu:n`: number of requested GPUs
+* `--gres=gpu:N`: number of requested GPUs (replace N with number)
 
-If you would like to request GPUs of a specific type, you can specify `--gres:gpu:type:n`.
+If you would like to request GPUs of a specific type, you can specify `--gres=gpu:TYPE:N`.
 
 ## Helpful links
 
