@@ -12,6 +12,7 @@ interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00
 * `-A`: project id
 * `-p`: partition name (choose `GPU`, `GPU-small` or `GPU-shared` depending on your usage)
 * `-t`: time (8 hours max limit)
+* `--gres=gpu:n`: Specifies the number of GPUs requested. Valid choices for 'n' are 1-8. (Note the "--" for this option)
 * `-N`: number of nodes
 * `--ntasks-per-node`: Number of cores to allocate per node [set this value high if you are running into memory issues]
 
