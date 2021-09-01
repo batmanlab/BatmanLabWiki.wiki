@@ -22,6 +22,7 @@ interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00 --ntasks-per-n
 interact -A bio170034p -p BatComputer --gres=gpu:rtx5000:1 -N 1 -t 8:00:00 --ntasks-per-node=2
 ```
 With a specific GPU
-* `--gres=gpu:rtx[5000,6000]:n`
+* `--gres=gpu:rtx[GPU type]:n`: GPU type can be `5000` or `6000` \
+
 Without a specific GPU
 * `--gres=gpu:n`
