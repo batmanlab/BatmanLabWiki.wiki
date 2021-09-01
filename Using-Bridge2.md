@@ -1,4 +1,4 @@
-## 1. Log in PSC (bridges2).
+## 1. Log in PSC (bridges2)
 Command: \
 ssh USERNAME@bridges2.psc.edu
 
