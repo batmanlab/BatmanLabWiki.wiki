@@ -1,0 +1,16 @@
+## 1. Log in PSC (bridges2).
+Command: \
+ssh USERNAME@bridges2.psc.edu
+
+Note: \
+You need to specify the node name, e.g., br011. The account you should use is your PSC account, not your XSEDE account. Also, creating public/private key for PSC is highly recommended to void entering password every time.
+
+## 2. Work with bridges2
+```
+interact -A bio170034p -p BatComputer --gres=gpu:rtx5000:1 -N 1 -t 8:00:00 --ntasks-per-node=2
+```
+* `-A`: project id
+* `-p`: partition name
+* `-t`: time (8 hours max limit)
+* `-N`: number of nodes
+* `--ntasks-per-node`: Number of cores to allocate per node [set this value high if you are running into memory issues]
