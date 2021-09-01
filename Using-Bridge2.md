@@ -7,7 +7,7 @@ You need to specify the node name, e.g., br011. The account you should use is yo
 
 ## 2. asc170022p grant
 ```
-interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00
+interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00 --ntasks-per-node=2
 ```
 * `-A`: project id
 * `-p`: partition name (choose `GPU`, `GPU-small` or `GPU-shared` depending on your usage)
