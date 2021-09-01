@@ -5,7 +5,7 @@ ssh USERNAME@bridges2.psc.edu
 Note: \
 You need to specify the node name, e.g., br011. The account you should use is your PSC account, not your XSEDE account. Also, creating public/private key for PSC is highly recommended to void entering password every time.
 
-## 2. asc170022p
+## 2. asc170022p grant
 ```
 interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00
 ```
