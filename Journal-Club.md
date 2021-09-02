@@ -1,5 +1,6 @@
 Timing: Friday 10:00 to 12:00 p.m
 **2021 Spring Semester**
+
 Session| Date| Topic| Application|Presenter|
 |:-------------| :------------- |:-------------| :-----|:-----|
 1|1/29/2021| [Causal Learning]||Kayhan
@@ -18,6 +19,7 @@ Session| Date| Topic| Application|Presenter|
 
 Timing: Friday 10:00 to 12:00 p.m
 **2020 Fall Semester**
+
 Session| Date| Topic| Presenter|
 |:-------------| :------------- |:-------------| :-----|
 1|9/11/2020| [Self-supervision with Superpixels: Training Few-shot Medical Image Segmentation without Annotation](https://arxiv.org/pdf/2007.09886.pdf)| Ke
