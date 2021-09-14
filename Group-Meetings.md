@@ -1,3 +1,19 @@
+Timing: Tuesday 2:15 p.m to 4:15 p.m
+
+**2021 Fall Semester**
+
+|Session| Date| Leader|Project
+|:-------------| :------------- |:---------|:---------|
+1| 09/14/2021|Junxiang|COPD project
+2| 09/28/2021| Max| Combat project
+3| 10/05/2021| Yanwu| Domain adaptation for segmentation
+4| 10/12/2021| Nihal| Using explanation to improve model calibration and uncertainty
+5| 10/19/2021|Ke| 
+
+
+
+
+
 Timing: Monday 11:00 a.m to 1:00 p.m
 
 **2021 Summer Semester**
@@ -10,7 +26,7 @@ Timing: Monday 11:00 a.m to 1:00 p.m
 4| 08/23/2021|Ying Xi| Segmentation - Master's project
 5| 08/30/2021|Sumedha| MICCAI - Concept-based Explanation
 6| 09/6/2021|Rohit| MICCAI- Self-supervised vessel segmentation
-7| 09/13/2021|Junxiang|COPD project
+7| 09/14/2021|Junxiang|COPD project
 8| 09/20/2021| Max| Combat project
 9| 09/27/2021| Yanwu| Domain adaptation for segmentation
 9| 10/04/2021| Nihal| Using explanation to improve model calibration and uncertainty
