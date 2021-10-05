@@ -9,7 +9,9 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 3| 10/12/2021| Yanwu| Domain adaptation for segmentation
 4| 10/19/2021| Nihal| Using explanation to improve model calibration and uncertainty
 5| 10/26/2021|Ke| 
-6| 11/03/2021|Shantanu| 
+6| 11/02/2021|Shantanu| 
+7| 11/09/2021| Matt|
+8| 11/16/2021| Tigmanshu| 
 
 
 
