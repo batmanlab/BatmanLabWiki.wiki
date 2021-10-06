@@ -12,6 +12,7 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 6| 11/02/2021|Shantanu| 
 7| 11/09/2021| Matt|
 8| 11/16/2021| Tigmanshu| 
+8| 11/30/2021| Rick| 
 
 
 
