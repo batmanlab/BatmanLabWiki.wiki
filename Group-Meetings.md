@@ -7,12 +7,12 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 1| 09/14/2021|Junxiang|COPD project
 2| 10/05/2021| Max| Combat project
 3| 10/12/2021| Yanwu| Domain adaptation for segmentation
-4| 10/19/2021| Nihal| Using explanation to improve model calibration and uncertainty
-5| 10/26/2021|Ke| 
-6| 11/02/2021|Shantanu| 
-7| 11/09/2021| Matt|
-8| 11/16/2021| Tigmanshu| 
-8| 11/30/2021| Rick| 
+4| 10/26/2021| Nihal| Using explanation to improve model calibration and uncertainty
+5| 11/02/2021|Ke| 
+6| 11/09/2021|Shantanu| 
+7| 11/16/2021| Matt|
+8| 11/30/2021| Tigmanshu| 
+8| 12/07/2021| Rick| 
 
 
 
