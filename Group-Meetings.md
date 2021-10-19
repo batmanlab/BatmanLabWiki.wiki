@@ -10,7 +10,7 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 4| 10/26/2021| Nihal| Using explanation to improve model calibration and uncertainty
 5| 11/02/2021|Ke| 
 6| 11/09/2021|Shantanu| 
-7| 11/16/2021| Matt|
+7| 11/16/2021| Matt| Structure-based Drug Discovery with Deep Generative Models
 8| 11/30/2021| Tigmanshu| 
 8| 12/07/2021| Rick| 
 
