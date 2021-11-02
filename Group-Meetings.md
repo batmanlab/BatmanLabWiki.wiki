@@ -8,7 +8,7 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 2| 10/05/2021| Max| Combat project
 3| 10/12/2021| Yanwu| Domain adaptation for segmentation
 4| 10/26/2021| Nihal| Using explanation to improve model calibration and uncertainty
-5| 11/02/2021|Ke| 
+5| 11/02/2021|Ke| Anatomy-Guided Abnormality Detection and Localization in Chest X-Rays Using Weak Labels
 6| 11/09/2021|Shantanu| 
 7| 11/16/2021| Matt| Structure-based drug discovery with deep generative models
 8| 11/30/2021| Tigmanshu| 
