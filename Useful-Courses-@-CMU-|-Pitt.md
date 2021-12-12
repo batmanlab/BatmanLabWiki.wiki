@@ -7,7 +7,7 @@
 * [10-716 | Pradeep Ravi Kumar] **Advanced Machine Learning: Theory and Methods.** [[Link]](https://www.cs.cmu.edu/~pradeepr/716/)
 * [36-708 | Aaditya Ramdas] **The ABCDE of Statistical Methods in Machine Learning.** [[Link]](https://36708.github.io/)
 * [10-708 | Eric P. Xing] **Probabilistic Graphical Models.** [[Link]](https://www.cs.cmu.edu/~epxing/Class/10708-20/index.html)
-* [11-785| Bhiksha Raj] ** Introduction to Deep Learning.**[[Link]](https://www.cs.cmu.edu/~bhiksha/courses/deeplearning/Fall.2015/)
+* [11-785| Bhiksha Raj] **Introduction to Deep Learning.**[[Link]](https://www.cs.cmu.edu/~bhiksha/courses/deeplearning/Fall.2015/)
 
 ## Statistics
 
