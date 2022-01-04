@@ -12,7 +12,7 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 6| 25/02/2022| Rick| 
 7| 4/03/2022| shantanu | 
 7| 11/03/2022| Matt | 
-8| 18/03/2022| Niahl | 
+8| 18/03/2022| Nihal | 
 
 Timing: Tuesday 2:15 p.m to 4:15 p.m
 
