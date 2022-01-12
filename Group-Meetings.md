@@ -1,18 +1,18 @@
 Timing: Tuesday 2:15 p.m to 4:15 p.m
 
-**2022 Fall Semester**
+**2022 Spring Semester**
 
-|Session| Date| Leader|Project
-|:-------------| :------------- |:---------|:---------|
-1| 18/01/2022|Junxiang| 
-2| 25/01/2022| Ke Yu |  
-3| 1/02/2022| Yangwu |  
-4| 8/02/2022| Li | 
-5| 15/02/2022| Max | 
-6| 22/02/2022| Rick| 
-7| 1/03/2022| Shantanu | 
-7| 8/03/2022| Matt | 
-8| 15/03/2022| Nihal | 
+|Session|Date|Leader|Project
+|:-------------|:------------- |:---------|:---------|
+1| 01/18/2022|Junxiang| 
+2| 01/25/2022| Ke Yu |  
+3| 02/01/2022| Yangwu |  
+4| 02/08/2022| Li | 
+5| 02/15/2022| Max | 
+6| 02/22/2022| Rick| 
+7| 03/01/2022| Shantanu | 
+8| 03/15/2022| Matt | 
+9| 03/22/2022| Nihal | 
 
 Timing: Tuesday 2:15 p.m to 4:15 p.m
 
