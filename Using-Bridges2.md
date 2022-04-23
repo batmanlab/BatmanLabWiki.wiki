@@ -15,7 +15,7 @@ The lab has its own partition called `BatComputer`, which has fewer total nodes 
 
 We also have access to shared PSC partitions `GPU`, `GPU-small`, and `GPU-shared` due to our current grant allocation, which has a limited number of service units (SUs). These have many more nodes and GPUs, but are shared with other research groups, and running jobs on them charges SUs to our grant allocation.
 
-|Partition  |Project ID|Node IDs   |GPU types        |Description|
+|Partition  |Account ID|Node IDs   |GPU types        |Description|
 |-----------|----------|-----------|-----------------|-----------|
 |BatComputer|bio170034p|dv[001-004]|rtx5000, rtx6000 |Lab cluster|
 |GPU        |asc170022p|v[001-033] |v100-16, v100-32|Jobs must request *all* 8 GPUs in the node|
@@ -39,7 +39,7 @@ interact -A asc170022p -p GPU-small --gres=gpu:1 -N 1 -t 08:00:00
 ```
 * `-A`: project id
 * `-p`: partition name
-* `-t`: time (8 hours max limit)
+* `-t`: time (48 hours max limit)
 * `-N`: number of nodes
 * `--ntasks-per-node`: Number of cores to allocate per node [set this value high if you are running into memory issues]
 * `--gres=gpu:N`: number of requested GPUs (replace N with number)
