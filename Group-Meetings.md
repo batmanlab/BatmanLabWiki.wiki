@@ -2,7 +2,7 @@
 
 |Session|Date|Leader|Project
 |:-------------|:------------- |:---------|:---------|
-1| 05/17/2022| Max |
+1| 05/17/2022| Max | SMI poster practice talk
 2| 05/24/2022| Yanwu |  
 3| 05/31/2022| Shantanu |  
 4| 06/07/2022| Nihal |
