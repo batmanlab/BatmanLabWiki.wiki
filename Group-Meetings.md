@@ -1,6 +1,21 @@
+## 2022 Summer Semester
+
+|Session|Date|Leader|Project
+|:-------------|:------------- |:---------|:---------|
+1| 05/17/2022| Max |
+2| 05/24/2022| Yanwu |  
+3| 05/31/2022| Shantanu |  
+4| 06/07/2022| Nihal |
+5| 06/14/2022| Matt | 
+6| 06/21/2022| Ming | 
+7| 06/28/2022| | 
+8| 07/05/2022|  | 
+9| 07/12/2022|  | 
+10| 07/19/2022|  | 
+
 Timing: Tuesday 2:15 p.m to 4:15 p.m
 
-**2022 Spring Semester**
+## 2022 Spring Semester
 
 |Session|Date|Leader|Project
 |:-------------|:------------- |:---------|:---------|
@@ -17,7 +32,7 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 
 Timing: Tuesday 2:15 p.m to 4:15 p.m
 
-**2021 Fall Semester**
+## 2021 Fall Semester
 
 |Session| Date| Leader|Project
 |:-------------| :------------- |:---------|:---------|
@@ -31,12 +46,9 @@ Timing: Tuesday 2:15 p.m to 4:15 p.m
 8| 11/30/2021| Tigmanshu| 
 8| 12/07/2021| Rick| Application of Gene Network on Cancer
 
-
-
-
 Timing: Monday 11:00 a.m to 1:00 p.m
 
-**2021 Summer Semester**
+## 2021 Summer Semester
 
 |Session| Date| Leader|Project
 |:-------------| :------------- |:---------|:---------|
@@ -53,11 +65,9 @@ Timing: Monday 11:00 a.m to 1:00 p.m
 10| 10/11/2021|Ke| 
 11| 10/18/2021|Shantanu| 
 
-
-
 Timing: 4:00 p.m to 5:30 p.m
 
-**2019 Spring Semester**
+## 2019 Spring Semester
 
 |Session| Date| Leader|
 |:-------------| :------------- |:---------|
@@ -69,7 +79,7 @@ Timing: 4:00 p.m to 5:30 p.m
 6| 04/01/2019|Payman Yadollahpour|
 7| 04/08/2019|Junxiang Chen|
 
-**2019 Summer Semester**
+## 2019 Summer Semester
 
 |Session| Date| Leader|
 |:-------------| :------------- |:---------|
@@ -82,8 +92,7 @@ Timing: 4:00 p.m to 5:30 p.m
 7|08/15/2019|Sumedha Singla - GAN Interpretability|
 8|08/22/2019|Yanwu Xu- NIPS paper|
 
-
-**2019 Fall Semester**
+## 2019 Fall Semester
 
 |Session| Date| Leader|Agenda
 |:-------------| :------------- |:---------|:---------|
