@@ -4,9 +4,9 @@
 qrsh -P batmanlab -l h_rt=13:00:00 -pe omp 8 -l mem_per_core=4G -l gpus=1 -l gpu_c=6.0
 ```
 
--P: Project
-h_rt: #hours you want to use
-gpu_c: Which particular gpu you want, usually 6.0, 7.0, 7.5, 8.0, 8.5
+* -P: Project
+* h_rt: #hours you want to use
+* gpu_c: Which particular gpu you want, usually 6.0, 7.0, 7.5, 8.0, 8.5
 
 Also after you are allocated with a GPU, type these 3 command in the following order:
 ```bash
