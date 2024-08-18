@@ -23,7 +23,7 @@
 ## 9. This will the output of successful connection 
 <img width="1728" alt="Screenshot 2024-08-17 at 3 54 04 PM" src="https://github.com/user-attachments/assets/ef9ecc31-808e-40a8-b10e-1cbaedbb2662">
 
-## 10. Interpreter will your conda environment path. For `Sync folders` the remote path will be your scc working directory path.
+## 10. The interpreter will be your conda environment path. For `Sync folders` the remote path will be your scc working directory path.
 **Do not use the paths in the screenshot, they are mine**
 <img width="1728" alt="Screenshot 2024-08-17 at 3 59 10 PM" src="https://github.com/user-attachments/assets/55200a50-cbd3-4ebc-97f3-44a50751369f">
 
